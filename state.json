@@ -564,103 +564,12 @@
   "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote": "2026-12-03",
   "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote": "2026-12-03"
  },
- "pending": [
-  {
-   "title": "Senior PHP / Laravel Developer – AWS & DevOps",
-   "url": "https://za.linkedin.com/jobs/view/senior-php-laravel-developer-%E2%80%93-aws-devops-at-remote-choice-4498134775",
-   "source": "LinkedIn",
-   "org": "Remote Choice",
-   "location": "South Africa",
-   "posted": "2026-12-03",
-   "snippet": "",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "linkedin:4498134775",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Senior HR Generalist - EMEA",
-   "url": "https://dz.linkedin.com/jobs/view/senior-hr-generalist-emea-at-canonical-4489644111",
-   "source": "LinkedIn",
-   "org": "Canonical",
-   "location": "Algiers, Algiers, Algeria",
-   "posted": "2026-12-02",
-   "snippet": "",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "linkedin:4489644111",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Remote (Sr.) Sales Manager Germany (m/f/d)",
-   "url": "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Remote (Sr.) Sales Manager Germany (m/f/d) Austria Germany Spain +3 more €45k–59k/yr manager",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Product Marketing Manager - PostgreSQL(Remote)",
-   "url": "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Product Marketing Manager - PostgreSQL(Remote) Americas Bulgaria Bucharest +5 more Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Product Marketing Manager - MongoDB (Remote)",
-   "url": "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Product Marketing Manager - MongoDB (Remote) Worldwide Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
+ "pending": [],
  "last_slot": "2026-12-03T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 133,
+   "count": 127,
    "error": ""
   },
   "ReliefWeb": {
@@ -690,7 +599,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -698,15 +607,10 @@
    "count": 0,
    "error": "RuntimeError: JSEARCH_API_KEY غير مضبوط (اشترك مجاناً في JSearch على RapidAPI)"
   },
-  "Jobs.ps (غزة)": {
-   "ok": false,
+  "📧 تنبيهات الوظائف في Gmail": {
+   "ok": true,
    "count": 0,
-   "error": "RuntimeError: لم أجد وظائف في الصفحة. بداية الرد: Title: Just a moment... URL Source: https://www.jobs.ps/locations/gaza-jobs Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ![Image 1: Icon for www.jobs.ps](https://www.jobs.ps/favicon.ico) ## www.jobs.ps ## Performing secur"
-  },
-  "Jobs.ps (عن بعد)": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: لم أجد وظائف في الصفحة. بداية الرد: Title: Just a moment... URL Source: https://www.jobs.ps/search?location=330 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ![Image 1: Icon for www.jobs.ps](https://www.jobs.ps/favicon.ico) ## www.jobs.ps ## Performing secur"
+   "error": ""
   },
   "UNjobs (بحث: Gaza)": {
    "ok": true,
