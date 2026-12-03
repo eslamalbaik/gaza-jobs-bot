@@ -91,8 +91,7 @@ class Http:
 
     def via_reader(self, url):
         """بعض المواقع تحظر سيرفرات GitHub؛ نقرأ الصفحة عبر خدمة r.jina.ai المجانية."""
-        r = self.s.get("https://r.jina.ai/" + url, timeout=60,
-                       headers={"X-Return-Format": "html", "Accept": "text/html"})
+        r = self.s.get("https://r.jina.ai/" + url, timeout=60)
         r.raise_for_status()
         return r
 
@@ -370,17 +369,38 @@ def parse_jobsps(text: str, name: str, hint) -> list[Job]:
     return out
 
 
+MD_JOB = re.compile(r"\[([^\]]{4,200})\]\((https://www\.jobs\.ps/jobs/[^)\s]+-\d+)\)")
+
+
+def parse_jobsps_markdown(text: str, name: str, hint) -> list[Job]:
+    """صيغة r.jina.ai النصية: [عنوان الوظيفة ...](https://www.jobs.ps/jobs/...-123)"""
+    out, seen = [], set()
+    for title, href in MD_JOB.findall(text):
+        if href in seen or "تقدَّم" in title or "تقدم الآن" in title:
+            continue
+        seen.add(href)
+        title = re.sub(r"\s+", " ", title).strip()
+        loc = "قطاع غزة" if "غزة" in title else ""
+        title = re.split(r"\s(?:قطاع غزة|رام الله|الخليل|نابلس|القدس|بيت لحم|جنين|العمل عن بعد)\b", title)[0].strip()
+        out.append(Job(title=title, url=href, source=name, location=loc, hint=hint,
+                       trusted_gaza=(hint == "gaza"), remote=(hint == "remote")))
+    return out
+
+
 def jobsps(http: Http, src: dict) -> list[Job]:
-    jobs = []
+    jobs, last_text = [], ""
     for page in range(1, src.get("pages", 1) + 1):
         sep = "&" if "?" in src["url"] else "?"
         r = http.get(src["url"] + (f"{sep}page={page}" if page > 1 else ""))
-        found = parse_jobsps(r.text, src["name"], src["hint"])
+        found = parse_jobsps(r.text, src["name"], src["hint"]) or \
+            parse_jobsps_markdown(r.text, src["name"], src["hint"])
         if not found:
+            last_text = r.text
             break
         jobs += found
     if not jobs:
-        raise RuntimeError("لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)")
+        sample = re.sub(r"\s+", " ", last_text[:300])
+        raise RuntimeError(f"لم أجد وظائف في الصفحة. بداية الرد: {sample}")
     return jobs
 
 
