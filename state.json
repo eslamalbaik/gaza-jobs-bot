@@ -544,14 +544,27 @@
   "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer": "2026-12-03",
   "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii": "2026-12-03",
   "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1": "2026-12-03",
-  "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3": "2026-12-03"
+  "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3": "2026-12-03",
+  "linkedin:4493395807": "2026-12-03",
+  "https://unjobs.org/vacancies/1796274173381": "2026-12-03",
+  "https://unjobs.org/vacancies/1796212855364": "2026-12-03",
+  "https://unjobs.org/vacancies/1796230846230": "2026-12-03",
+  "https://unjobs.org/vacancies/1796133722108": "2026-12-03",
+  "https://unjobs.org/vacancies/1796205668883": "2026-12-03",
+  "https://unjobs.org/vacancies/1796144452565": "2026-12-03",
+  "https://unjobs.org/vacancies/1796101256783": "2026-12-03",
+  "https://unjobs.org/vacancies/1796058048078": "2026-12-03",
+  "https://unjobs.org/vacancies/1796058047572": "2026-12-03",
+  "https://unjobs.org/vacancies/1796040053938": "2026-12-03",
+  "https://unjobs.org/vacancies/1796032911017": "2026-12-03",
+  "https://unjobs.org/vacancies/1796014874160": "2026-12-03"
  },
  "pending": [],
  "last_slot": "2026-12-03T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 141,
+   "count": 158,
    "error": ""
   },
   "ReliefWeb": {
@@ -584,9 +597,24 @@
    "count": 38,
    "error": ""
   },
-  "UNjobs (Gaza)": {
-   "ok": true,
+  "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
+   "ok": false,
    "count": 0,
+   "error": "RuntimeError: JSEARCH_API_KEY غير مضبوط (اشترك مجاناً في JSearch على RapidAPI)"
+  },
+  "Jobs.ps (غزة)": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.jobs.ps/locations/gaza-jobs"
+  },
+  "Jobs.ps (عن بعد)": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.jobs.ps/search?location=330"
+  },
+  "UNjobs (بحث: Gaza)": {
+   "ok": true,
+   "count": 25,
    "error": ""
   },
   "UNjobs (Remote / Home-based)": {
@@ -594,65 +622,10 @@
    "count": 25,
    "error": ""
   },
-  "Devex": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.devex.com/jobs/search?query=Gaza"
-  },
-  "Idealist": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)"
-  },
-  "Idealist (Remote)": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)"
-  },
-  "Global Health Council": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)"
-  },
   "CORE Group": {
    "ok": true,
    "count": 8,
    "error": ""
-  },
-  "Indeed": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.indeed.com/jobs?q=Gaza&l="
-  },
-  "Indeed (Remote)": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.indeed.com/jobs?q=developer+worldwide&l=Remote"
-  },
-  "Glassdoor": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.glassdoor.com/Job/gaza-jobs-SRCH_KO0,4.htm"
-  },
-  "SimplyHired": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.simplyhired.com/search?q=developer&l=remote"
-  },
-  "CareerBuilder": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: HTTP Forbidden for url: https://www.careerbuilder.com/"
-  },
-  "Computerjobs.com": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.computerjobs.com/us/en/Errors/500.aspx"
-  },
-  "DC Jobs": {
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)"
   },
   "StillOpen": {
    "ok": true,
@@ -676,7 +649,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 329,
+   "count": 330,
    "error": ""
   }
  }
