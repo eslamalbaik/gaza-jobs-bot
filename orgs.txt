@@ -1,0 +1,137 @@
+# المؤسسات من قائمتك — أي وظيفة من هذه المؤسسات تأخذ علامة "من قائمتك" في الإيميل.
+# سطر لكل اسم (إنجليزي أو عربي). الأسطر التي تبدأ بـ # تُتجاهل.
+UNRWA
+UNICEF
+World Food Programme
+WFP
+World Health Organization
+UNDP
+OCHA
+UNFPA
+UNOPS
+FAO
+ICRC
+International Committee of the Red Cross
+ACTED
+Save the Children
+CARE International
+International Rescue Committee
+Norwegian Refugee Council
+Danish Refugee Council
+Médecins Sans Frontières
+Medecins Sans Frontieres
+Doctors Without Borders
+Medical Aid for Palestinians
+Action Against Hunger
+Action contre la Faim
+Première Urgence Internationale
+Premiere Urgence
+Project HOPE
+Solidarités International
+Solidarites International
+Oxfam
+Humanity & Inclusion
+Humanity and Inclusion
+CESVI
+WeWorld
+Global Communities
+Catholic Relief Services
+Norwegian People's Aid
+UK-Med
+ANERA
+American Near East Refugee Aid
+Islamic Relief
+Mercy Corps
+World Vision
+War Child
+DanChurchAid
+Caritas Jerusalem
+MedGlobal
+Japan International Volunteer Center
+Middle East Children's Alliance
+Samaritan's Purse
+International Medical Corps
+Relief International
+Alianza por la Solidaridad
+Terre des Hommes
+Norwegian Church Aid
+HEKS
+IOCC
+International Orthodox Christian Charities
+People in Need
+AVSI
+Peace Winds
+ActionAid
+World Central Kitchen
+Global Empowerment Mission
+Palestine Red Crescent
+PRCS
+Gaza Community Mental Health
+GCMHP
+Palestinian Medical Relief
+PMRS
+Union of Health Care Committees
+UHCC
+Palestinian Agricultural Relief
+PARC
+Union of Agricultural Work Committees
+UAWC
+Al Mezan
+Palestinian Centre for Human Rights
+PCHR
+Addameer
+Ma'an Development
+MA'AN
+Tamer Institute
+Culture and Free Thought
+CFTA
+Women's Affairs Center
+Aisha Association
+Atfaluna
+Palestinian Center for Democracy and Conflict Resolution
+PCDCR
+Community Media Center
+YWCA
+Haidar Abdel Shafi
+Remedial Education Center
+Palestine Future Foundation
+Al Ataa
+Ajyal
+جمعية الثقافة والفكر الحر
+جمعية أجيال للإبداع والتطوير
+جمعية إنعاش الأسرة
+جمعية المرأة العاملة
+مركز شؤون المرأة
+جمعية عايشة
+برنامج غزة للصحة النفسية
+الإغاثة الطبية
+اتحاد لجان الرعاية الصحية
+الهلال الأحمر الفلسطيني
+جمعية أطفالنا للصم
+جمعية الحق في الحياة
+جمعية الأمل لتأهيل المعاقين
+أصدقاء مرضى السرطان
+أرض الإنسان
+الإغاثة الزراعية
+اتحاد لجان العمل الزراعي
+معاً
+مركز الميزان
+المركز الفلسطيني لحقوق الإنسان
+مؤسسة الضمير
+فلسطين الغد
+جمعية يافا
+جمعية فجر
+جمعية نخوة
+جمعية أغصان
+الفجر الجديد
+جمعية بادر
+جمعية العطاء
+فلسطين المستقبل
+فارس العرب
+حيدر عبد الشافي
+مركز العلم والثقافة
+مركز الإعلام المجتمعي
+مؤسسة تامر
+الخريجات الجامعيات
+الشابات المسيحية
+الدراسات النسوية
