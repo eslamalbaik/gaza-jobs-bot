@@ -557,14 +557,53 @@
   "https://unjobs.org/vacancies/1796058047572": "2026-12-03",
   "https://unjobs.org/vacancies/1796040053938": "2026-12-03",
   "https://unjobs.org/vacancies/1796032911017": "2026-12-03",
-  "https://unjobs.org/vacancies/1796014874160": "2026-12-03"
+  "https://unjobs.org/vacancies/1796014874160": "2026-12-03",
+  "linkedin:4498134775": "2026-12-03",
+  "linkedin:4489644111": "2026-12-03"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior PHP / Laravel Developer – AWS & DevOps",
+   "url": "https://za.linkedin.com/jobs/view/senior-php-laravel-developer-%E2%80%93-aws-devops-at-remote-choice-4498134775",
+   "source": "LinkedIn",
+   "org": "Remote Choice",
+   "location": "South Africa",
+   "posted": "2026-12-03",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4498134775",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Senior HR Generalist - EMEA",
+   "url": "https://dz.linkedin.com/jobs/view/senior-hr-generalist-emea-at-canonical-4489644111",
+   "source": "LinkedIn",
+   "org": "Canonical",
+   "location": "Algiers, Algiers, Algeria",
+   "posted": "2026-12-02",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4489644111",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-03T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 158,
+   "count": 153,
    "error": ""
   },
   "ReliefWeb": {
@@ -584,7 +623,7 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 64,
+   "count": 60,
    "error": ""
   },
   "Jobicy": {
@@ -605,12 +644,12 @@
   "Jobs.ps (غزة)": {
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.jobs.ps/locations/gaza-jobs"
+   "error": "RuntimeError: لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)"
   },
   "Jobs.ps (عن بعد)": {
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.jobs.ps/search?location=330"
+   "error": "RuntimeError: لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)"
   },
   "UNjobs (بحث: Gaza)": {
    "ok": true,
@@ -649,7 +688,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 330,
+   "count": 332,
    "error": ""
   }
  }
