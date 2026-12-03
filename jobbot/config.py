@@ -97,14 +97,24 @@ HTML_SOURCES = [
     # {"name": "Remoty", "url": "https://.../jobs", "link": r"/jobs?/", "hint": "remote"},
 ]
 
-# ---------------------------------------------------------------- Jobs.ps (فلسطين)
-JOBSPS_PAGES = [
-    {"name": "Jobs.ps (غزة)", "url": "https://www.jobs.ps/locations/gaza-jobs", "hint": "gaza", "pages": 3},
-    {"name": "Jobs.ps (عن بعد)", "url": "https://www.jobs.ps/search?location=330", "hint": "remote", "pages": 2},
+# ---------------------------------------------------------------- تنبيهات الوظائف من Gmail
+# jobs.ps / Indeed / Glassdoor / Idealist / Devex ... تحمي مواقعها من السيرفرات (Cloudflare/CAPTCHA).
+# الحل المسموح: اشترك في "تنبيهات الوظائف" بالإيميل في كل موقع، والبوت يقرأ هذه الإيميلات
+# من Gmail (IMAP) بنفس EMAIL_USER و EMAIL_APP_PASSWORD، ويستخرج روابط الوظائف منها.
+# البوت يقرأ فقط ولا يغيّر شيئاً في بريدك (تبقى الرسائل كما هي).
+EMAIL_ALERTS_DAYS = 2
+EMAIL_ALERT_SOURCES = [
+    # name: اسم المصدر في الإيميل | from: جزء من عنوان المرسل | link: نمط روابط الوظائف | hint
+    {"name": "Jobs.ps (تنبيهات)", "from": "jobs.ps", "link": r"jobs\.ps/(?:en/)?jobs/[^\s\"'<>?#]+-\d+", "hint": "gaza"},
+    {"name": "Indeed (تنبيهات)", "from": "indeed", "link": r"indeed\.com/(?:rc/clk|viewjob|pagead/clk|m/viewjob)", "hint": None},
+    {"name": "Glassdoor (تنبيهات)", "from": "glassdoor", "link": r"glassdoor\.[a-z.]+/(?:job-listing|partner/jobListing|Job/)", "hint": None},
+    {"name": "Idealist (تنبيهات)", "from": "idealist", "link": r"idealist\.org/[a-z]{2}/(?:nonprofit|ngo)-job/", "hint": None},
+    {"name": "Devex (تنبيهات)", "from": "devex", "link": r"devex\.com/jobs/", "hint": None},
+    {"name": "SimplyHired (تنبيهات)", "from": "simplyhired", "link": r"simplyhired\.[a-z.]+/(?:job|search)", "hint": None},
+    {"name": "CareerBuilder (تنبيهات)", "from": "careerbuilder", "link": r"careerbuilder\.com/job/", "hint": None},
+    {"name": "ReliefWeb (تنبيهات)", "from": "reliefweb", "link": r"reliefweb\.int/job/\d+", "hint": None},
+    {"name": "LinkedIn (تنبيهات)", "from": "jobalerts-noreply@linkedin.com", "link": r"linkedin\.com/(?:comm/)?jobs/view/\d+", "hint": None},
 ]
-
-# مواقع تحظر سيرفرات GitHub (403): نعيد قراءتها عبر خدمة r.jina.ai المجانية
-PROXY_FALLBACK_DOMAINS = ["jobs.ps"]
 
 # ---------------------------------------------------------------- Google for Jobs عبر JSearch
 # Indeed / Glassdoor / SimplyHired / CareerBuilder / Devex / Idealist تحظر سيرفرات GitHub مباشرة،

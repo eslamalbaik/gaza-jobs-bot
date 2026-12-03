@@ -80,20 +80,12 @@ class Http:
                 if r.status_code in (429, 999) and attempt == 0:
                     time.sleep(8)
                     continue
-                if r.status_code == 403 and any(d in url for d in config.PROXY_FALLBACK_DOMAINS):
-                    return self.via_reader(url)
                 r.raise_for_status()
                 return r
             except requests.RequestException as e:
                 last = e
                 time.sleep(2)
         raise last
-
-    def via_reader(self, url):
-        """بعض المواقع تحظر سيرفرات GitHub؛ نقرأ الصفحة عبر خدمة r.jina.ai المجانية."""
-        r = self.s.get("https://r.jina.ai/" + url, timeout=60)
-        r.raise_for_status()
-        return r
 
     def post_json(self, url, payload):
         r = self.s.post(url, json=payload, timeout=TIMEOUT)
@@ -348,59 +340,59 @@ def generic_html(http: Http, src: dict) -> list[Job]:
     return jobs
 
 
-# ============================================================== Jobs.ps
-def parse_jobsps(text: str, name: str, hint) -> list[Job]:
-    soup = BeautifulSoup(text, "lxml")
-    out = []
-    for a in soup.select("a.list-3--row"):
-        href = urljoin("https://www.jobs.ps/", a.get("href", ""))
-        if not re.search(r"/jobs/.+-\d+$", href):
-            continue
-        cells = a.select(".list-3--cell-1")
-        comp = a.select_one(".list--cell--company")
-        org = clean(comp.get_text(" ")) if comp else ""
-        first = clean(cells[0].get_text(" ")) if cells else clean(a.get_text(" "))
-        title = first[: -len(org)].strip() if org and first.endswith(org) else first.replace(org, "").strip()
-        loc = clean(cells[1].get_text(" ")) if len(cells) > 1 else ""
-        date = clean(cells[2].get_text(" ")) if len(cells) > 2 else ""
-        out.append(Job(title=title, url=href, source=name, org=org, location=loc, posted=date,
-                       hint=hint, trusted_gaza=(hint == "gaza" and "غزة" in loc),
-                       remote=(hint == "remote")))
-    return out
-
-
-MD_JOB = re.compile(r"\[([^\]]{4,200})\]\((https://www\.jobs\.ps/jobs/[^)\s]+-\d+)\)")
-
-
-def parse_jobsps_markdown(text: str, name: str, hint) -> list[Job]:
-    """صيغة r.jina.ai النصية: [عنوان الوظيفة ...](https://www.jobs.ps/jobs/...-123)"""
+# ============================================================== تنبيهات الوظائف من Gmail (IMAP)
+def parse_alert_email(html_body: str, src: dict) -> list[Job]:
+    soup = BeautifulSoup(html_body, "lxml")
+    pat = re.compile(src["link"])
     out, seen = [], set()
-    for title, href in MD_JOB.findall(text):
-        if href in seen or "تقدَّم" in title or "تقدم الآن" in title:
+    for a in soup.find_all("a", href=True):
+        href = html.unescape(a["href"])
+        if not pat.search(href):
             continue
-        seen.add(href)
-        title = re.sub(r"\s+", " ", title).strip()
-        loc = "قطاع غزة" if "غزة" in title else ""
-        title = re.split(r"\s(?:قطاع غزة|رام الله|الخليل|نابلس|القدس|بيت لحم|جنين|العمل عن بعد)\b", title)[0].strip()
-        out.append(Job(title=title, url=href, source=name, location=loc, hint=hint,
-                       trusted_gaza=(hint == "gaza"), remote=(hint == "remote")))
+        title = clean(a.get_text(" "), 200)
+        if len(title) < 5 or re.search(r"(?i)^(apply|view|see|تقدم|عرض|more)", title):
+            continue
+        key = title.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        box = a.find_parent(["td", "tr", "table", "div", "li"]) or a
+        ctx = clean(box.get_text(" "), 400)
+        out.append(Job(title=title, url=href.split("&utm")[0], source=src["name"], snippet=ctx,
+                       location=ctx.replace(title, "", 1)[:150], hint=src.get("hint")))
     return out
 
 
-def jobsps(http: Http, src: dict) -> list[Job]:
-    jobs, last_text = [], ""
-    for page in range(1, src.get("pages", 1) + 1):
-        sep = "&" if "?" in src["url"] else "?"
-        r = http.get(src["url"] + (f"{sep}page={page}" if page > 1 else ""))
-        found = parse_jobsps(r.text, src["name"], src["hint"]) or \
-            parse_jobsps_markdown(r.text, src["name"], src["hint"])
-        if not found:
-            last_text = r.text
-            break
-        jobs += found
-    if not jobs:
-        sample = re.sub(r"\s+", " ", last_text[:300])
-        raise RuntimeError(f"لم أجد وظائف في الصفحة. بداية الرد: {sample}")
+def email_alerts(http=None) -> list[Job]:
+    import email
+    import imaplib
+    from datetime import datetime, timedelta
+    user = os.environ.get("EMAIL_USER", "").strip()
+    pwd = re.sub(r"[^A-Za-z0-9]", "", os.environ.get("EMAIL_APP_PASSWORD", ""))
+    if not user or not pwd:
+        raise RuntimeError("EMAIL_USER / EMAIL_APP_PASSWORD غير مضبوطين")
+    since = (datetime.utcnow() - timedelta(days=config.EMAIL_ALERTS_DAYS)).strftime("%d-%b-%Y")
+    jobs = []
+    m = imaplib.IMAP4_SSL("imap.gmail.com", 993)
+    try:
+        m.login(user, pwd)
+        m.select("INBOX", readonly=True)
+        for src in config.EMAIL_ALERT_SOURCES:
+            typ, data = m.search(None, f'(SINCE {since} FROM "{src["from"]}")')
+            for num in (data[0].split() if typ == "OK" and data and data[0] else [])[-30:]:
+                typ, msg_data = m.fetch(num, "(BODY.PEEK[])")
+                if typ != "OK":
+                    continue
+                msg = email.message_from_bytes(msg_data[0][1])
+                for part in msg.walk():
+                    if part.get_content_type() == "text/html":
+                        body = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
+                        jobs += parse_alert_email(body, src)
+    finally:
+        try:
+            m.logout()
+        except Exception:
+            pass
     return jobs
 
 
@@ -487,8 +479,7 @@ def all_sources():
         ("Working Nomads", workingnomads),
         ("Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)", jsearch),
     ]
-    for s in config.JOBSPS_PAGES:
-        srcs.append((s["name"], lambda h, s=s: jobsps(h, s)))
+    srcs.append(("📧 تنبيهات الوظائف في Gmail", email_alerts))
     for s in config.HTML_SOURCES:
         srcs.append((s["name"], lambda h, s=s: generic_html(h, s)))
     for s in config.RSS_SOURCES:
