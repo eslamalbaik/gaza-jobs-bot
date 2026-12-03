@@ -134,3 +134,50 @@ def test_facebook_regex():
     page = '..."message":{"text":"\\u0625\\u0639\\u0644\\u0627\\u0646 \\u062a\\u0648\\u0638\\u064a\\u0641: \\u0645\\u0637\\u0644\\u0648\\u0628 \\u0645\\u0628\\u0631\\u0645\\u062c \\u0641\\u064a \\u063a\\u0632\\u0629 \\u0644\\u0644\\u0639\\u0645\\u0644"}...'
     texts = [json.loads(f'"{x.group(1)}"') for x in sources.FB_MSG.finditer(page)]
     assert texts and "مطلوب مبرمج" in texts[0]
+
+
+JOBSPS_HTML = """
+<div class="list-3"><a class="list-3--title list-3--row" href="https://www.jobs.ps/jobs/head-of-base-70247">
+<div class="list-3--cell-1"><span>Head of Base - Gaza</span><div class="list--cell--company">Action Against Hunger AAH</div></div>
+<div class="list-3--cell-1"><span class="tooltip">قطاع غزة</span></div><div class="list-3--cell-1">3, Dec</div></a>
+<a class="list-3--title list-3--row" href="/jobs/%D9%85%D8%B7%D9%88%D8%B1-70300">
+<div class="list-3--cell-1">مطور ويب<div class="list--cell--company">شركة س</div></div>
+<div class="list-3--cell-1">قطاع غزة</div><div class="list-3--cell-1">2, Dec</div></a></div>
+<a href="/locations/gaza-jobs">وظائف غزة</a>
+"""
+
+
+def test_jobsps_parse():
+    jobs = sources.parse_jobsps(JOBSPS_HTML, "Jobs.ps (غزة)", "gaza")
+    assert [j.title for j in jobs] == ["Head of Base - Gaza", "مطور ويب"]
+    assert jobs[0].org == "Action Against Hunger AAH" and jobs[0].location == "قطاع غزة"
+    ds = [classify(j) for j in jobs]
+    assert all(d and d["where"] == "gaza" for d in ds)
+    assert ds[1]["cat"] == "it" and ds[0]["my_org"]
+
+
+def test_jsearch_skips_outside_digest_hours(monkeypatch):
+    monkeypatch.setenv("JSEARCH_API_KEY", "x")
+    monkeypatch.delenv("JSEARCH_FORCE", raising=False)
+    monkeypatch.setattr(sources.config, "DIGEST_HOURS", [])
+    assert sources.jsearch(None) == []
+
+
+def test_jsearch_parse(monkeypatch):
+    monkeypatch.setenv("JSEARCH_API_KEY", "x")
+    monkeypatch.setenv("JSEARCH_FORCE", "1")
+
+    class R:
+        def json(self):
+            return {"data": [{"job_title": "Backend Engineer", "employer_name": "Acme", "job_publisher": "Indeed",
+                              "job_apply_link": "https://indeed.com/j/1", "job_country": "", "job_is_remote": True,
+                              "job_posted_at_datetime_utc": "2026-12-02T10:00:00Z", "job_description": "Work from anywhere"}]}
+
+    class H:
+        def get(self, url, **kw):
+            assert kw["headers"]["X-RapidAPI-Host"] == "jsearch.p.rapidapi.com"
+            return R()
+
+    jobs = sources.jsearch(H())
+    assert jobs and jobs[0].source.startswith("Indeed") and jobs[0].remote
+    assert classify(jobs[0])["where"] == "remote"
