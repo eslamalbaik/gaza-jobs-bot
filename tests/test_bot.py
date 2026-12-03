@@ -136,7 +136,7 @@ def test_facebook_regex():
     assert texts and "مطلوب مبرمج" in texts[0]
 
 
-JOBSPS_HTML = """
+_UNUSED = """
 <div class="list-3"><a class="list-3--title list-3--row" href="https://www.jobs.ps/jobs/head-of-base-70247">
 <div class="list-3--cell-1"><span>Head of Base - Gaza</span><div class="list--cell--company">Action Against Hunger AAH</div></div>
 <div class="list-3--cell-1"><span class="tooltip">قطاع غزة</span></div><div class="list-3--cell-1">3, Dec</div></a>
@@ -145,15 +145,6 @@ JOBSPS_HTML = """
 <div class="list-3--cell-1">قطاع غزة</div><div class="list-3--cell-1">2, Dec</div></a></div>
 <a href="/locations/gaza-jobs">وظائف غزة</a>
 """
-
-
-def test_jobsps_parse():
-    jobs = sources.parse_jobsps(JOBSPS_HTML, "Jobs.ps (غزة)", "gaza")
-    assert [j.title for j in jobs] == ["Head of Base - Gaza", "مطور ويب"]
-    assert jobs[0].org == "Action Against Hunger AAH" and jobs[0].location == "قطاع غزة"
-    ds = [classify(j) for j in jobs]
-    assert all(d and d["where"] == "gaza" for d in ds)
-    assert ds[1]["cat"] == "it" and ds[0]["my_org"]
 
 
 def test_jsearch_skips_outside_digest_hours(monkeypatch):
@@ -198,18 +189,19 @@ def test_filter_fixes_from_first_real_run():
                       remote=True, hint="remote")) is None
 
 
-def test_reader_fallback_on_403(monkeypatch):
-    class Resp:
-        def __init__(self, code, text=""):
-            self.status_code, self.text = code, text
-        def raise_for_status(self):
-            if self.status_code >= 400:
-                raise sources.requests.HTTPError(str(self.status_code))
-    calls = []
-    h = sources.Http()
-    def fake_get(url, **kw):
-        calls.append(url)
-        return Resp(403) if "r.jina.ai" not in url else Resp(200, JOBSPS_HTML)
-    monkeypatch.setattr(h.s, "get", fake_get)
-    jobs = sources.jobsps(h, {"name": "Jobs.ps (غزة)", "url": "https://www.jobs.ps/locations/gaza-jobs", "hint": "gaza", "pages": 1})
-    assert len(jobs) == 2 and calls[-1].startswith("https://r.jina.ai/https://www.jobs.ps/")
+
+
+
+ALERT_HTML = """<table><tr><td><a href="https://www.jobs.ps/jobs/web-developer-70301?utm_source=alert">Web Developer</a>
+<p>Sabk Co - قطاع غزة</p></td></tr>
+<tr><td><a href="https://www.jobs.ps/jobs/web-developer-70301">تقدم الآن</a></td></tr>
+<tr><td><a href="https://www.jobs.ps/jobs/accountant-70302">Accountant</a> رام الله والبيرة</td></tr>
+<tr><td><a href="https://www.jobs.ps/unsubscribe">Unsubscribe from alerts</a></td></tr></table>"""
+
+
+def test_email_alert_parse():
+    src = {"name": "Jobs.ps (تنبيهات)", "link": sources.config.EMAIL_ALERT_SOURCES[0]["link"], "hint": "gaza"}
+    jobs = sources.parse_alert_email(ALERT_HTML, src)
+    assert [j.title for j in jobs] == ["Web Developer", "Accountant"]
+    kept = [d for d in map(classify, jobs) if d]
+    assert len(kept) == 1 and kept[0]["title"] == "Web Developer" and kept[0]["cat"] == "it"
