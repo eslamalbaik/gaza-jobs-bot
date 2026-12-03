@@ -333,6 +333,8 @@ def parse_generic_html(text: str, base: str, link_re: str, name: str, hint) -> l
 def generic_html(http: Http, src: dict) -> list[Job]:
     r = http.get(src["url"])
     jobs = parse_generic_html(r.text, src["url"], src["link"], src["name"], src.get("hint"))
+    if not jobs and re.search(r"no vacancies|no jobs|0 jobs|no results", r.text, re.I):
+        return []                      # الصفحة سليمة لكن لا توجد وظائف حالياً
     if not jobs:
         raise RuntimeError("الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)")
     return jobs

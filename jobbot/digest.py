@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import os
+import re
 import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -67,8 +68,11 @@ def build(jobs: list[dict], health: dict, slot_label: str) -> tuple[str, str]:
 
 
 def send(subject: str, body_html: str) -> None:
-    user = os.environ["EMAIL_USER"]
-    pwd = os.environ["EMAIL_APP_PASSWORD"]
+    user = os.environ["EMAIL_USER"].strip()
+    # كلمة مرور التطبيق: نحذف المسافات وأي رموز غير لاتينية دخلت بالنسخ
+    pwd = re.sub(r"[^A-Za-z0-9]", "", os.environ["EMAIL_APP_PASSWORD"])
+    if len(pwd) != 16:
+        raise RuntimeError(f"EMAIL_APP_PASSWORD يجب أن يكون 16 حرفاً إنجليزياً، الموجود {len(pwd)}")
     to = os.environ.get("EMAIL_TO") or config.EMAIL_TO_DEFAULT
     msg = MIMEMultipart("alternative")
     msg["Subject"], msg["From"], msg["To"] = subject, f"Gaza Jobs Bot <{user}>", to

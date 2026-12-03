@@ -115,8 +115,6 @@ HTML_SOURCES = [
      "link": r"twine\.net/jobs/[^?#]+", "hint": "remote"},
     {"name": "Emploitic (Télétravail)", "url": "https://emploitic.com/offres-d-emploi?search=t%C3%A9l%C3%A9travail",
      "link": r"emploitic\.com/entreprises/.+/offres-d-emploi/", "hint": "remote"},
-    {"name": "Working Nomads (Anywhere)", "url": "https://www.workingnomads.com/remote-jobs-worldwide",
-     "link": r"workingnomads\.com/jobs/", "hint": "remote"},
     # ضع هنا روابط Djoblik / Bab El Maal / Diaspire / Remoty / Sahla عندما تتأكد منها، مثال:
     # {"name": "Remoty", "url": "https://.../jobs", "link": r"/jobs?/", "hint": "remote"},
 ]
