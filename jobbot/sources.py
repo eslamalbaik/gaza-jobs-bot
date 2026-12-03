@@ -325,7 +325,7 @@ def parse_generic_html(text: str, base: str, link_re: str, name: str, hint) -> l
             org = clean(str(nxt))[:100] if isinstance(nxt, str) else ""
         out.append(Job(title=title, url=href, source=name, org=org, location="",
                        snippet=ctx, hint=hint,
-                       trusted_gaza=(hint == "gaza" and "unjobs.org" in base),
+                       trusted_gaza=(hint == "gaza" and "unjobs.org/duty_stations/gaza" in base),
                        remote=(hint == "remote" and "home-based" in base)))
     return out
 
@@ -337,6 +337,70 @@ def generic_html(http: Http, src: dict) -> list[Job]:
         return []                      # الصفحة سليمة لكن لا توجد وظائف حالياً
     if not jobs:
         raise RuntimeError("الصفحة فُتحت لكن لم أجد روابط وظائف (الموقع يعتمد JavaScript أو يمنع البوتات)")
+    return jobs
+
+
+# ============================================================== Jobs.ps
+def parse_jobsps(text: str, name: str, hint) -> list[Job]:
+    soup = BeautifulSoup(text, "lxml")
+    out = []
+    for a in soup.select("a.list-3--row"):
+        href = urljoin("https://www.jobs.ps/", a.get("href", ""))
+        if not re.search(r"/jobs/.+-\d+$", href):
+            continue
+        cells = a.select(".list-3--cell-1")
+        comp = a.select_one(".list--cell--company")
+        org = clean(comp.get_text(" ")) if comp else ""
+        first = clean(cells[0].get_text(" ")) if cells else clean(a.get_text(" "))
+        title = first[: -len(org)].strip() if org and first.endswith(org) else first.replace(org, "").strip()
+        loc = clean(cells[1].get_text(" ")) if len(cells) > 1 else ""
+        date = clean(cells[2].get_text(" ")) if len(cells) > 2 else ""
+        out.append(Job(title=title, url=href, source=name, org=org, location=loc, posted=date,
+                       hint=hint, trusted_gaza=(hint == "gaza" and "غزة" in loc),
+                       remote=(hint == "remote")))
+    return out
+
+
+def jobsps(http: Http, src: dict) -> list[Job]:
+    jobs = []
+    for page in range(1, src.get("pages", 1) + 1):
+        sep = "&" if "?" in src["url"] else "?"
+        r = http.get(src["url"] + (f"{sep}page={page}" if page > 1 else ""))
+        found = parse_jobsps(r.text, src["name"], src["hint"])
+        if not found:
+            break
+        jobs += found
+    if not jobs:
+        raise RuntimeError("لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)")
+    return jobs
+
+
+# ============================================================== Google for Jobs عبر JSearch
+def jsearch(http: Http) -> list[Job]:
+    key = os.environ.get("JSEARCH_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("JSEARCH_API_KEY غير مضبوط (اشترك مجاناً في JSearch على RapidAPI)")
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    hour = datetime.now(ZoneInfo(config.TIMEZONE)).hour
+    if hour not in config.DIGEST_HOURS and not os.environ.get("JSEARCH_FORCE"):
+        return []        # نوفّر الطلبات المجانية: يعمل فقط في ساعة الإيميل
+    headers = {"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"}
+    jobs = []
+    for q in config.JSEARCH_QUERIES:
+        params = urlencode({"query": q["query"], "page": 1, "num_pages": 1,
+                            "date_posted": config.JSEARCH_DATE_POSTED})
+        data = http.get(f"https://jsearch.p.rapidapi.com/search?{params}", headers=headers).json()
+        for d in data.get("data", []) or []:
+            loc = ", ".join(filter(None, [d.get("job_city"), d.get("job_state"), d.get("job_country")]))
+            if d.get("job_is_remote"):
+                loc = (loc + ", Remote").strip(", ")
+            jobs.append(Job(title=d.get("job_title", ""), url=d.get("job_apply_link") or d.get("job_google_link", ""),
+                            source=f"{d.get('job_publisher') or 'Google Jobs'} (عبر JSearch)",
+                            org=d.get("employer_name", ""), location=loc,
+                            posted=(d.get("job_posted_at_datetime_utc") or "")[:10],
+                            snippet=clean(d.get("job_description"), 2500), hint=q["hint"],
+                            remote=bool(d.get("job_is_remote"))))
     return jobs
 
 
@@ -392,7 +456,10 @@ def all_sources():
         ("Remotive", remotive),
         ("Jobicy", jobicy),
         ("Working Nomads", workingnomads),
+        ("Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)", jsearch),
     ]
+    for s in config.JOBSPS_PAGES:
+        srcs.append((s["name"], lambda h, s=s: jobsps(h, s)))
     for s in config.HTML_SOURCES:
         srcs.append((s["name"], lambda h, s=s: generic_html(h, s)))
     for s in config.RSS_SOURCES:

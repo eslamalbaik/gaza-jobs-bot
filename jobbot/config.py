@@ -80,35 +80,13 @@ LINKEDIN_REMOTE_LOCATIONS = ["Worldwide", "Algeria"]   # Algeria: للبحث ع�
 # link: تعبير منتظم لروابط الوظائف داخل الصفحة
 # hint: gaza / remote  (نوع الصفحة، يساعد الفلترة)
 HTML_SOURCES = [
-    {"name": "UNjobs (Gaza)", "url": "https://unjobs.org/duty_stations/gaza",
+    {"name": "UNjobs (بحث: Gaza)", "url": "https://unjobs.org/search/Gaza",
      "link": r"unjobs\.org/vacancies/", "hint": "gaza"},
     {"name": "UNjobs (Remote / Home-based)", "url": "https://unjobs.org/duty_stations/home-based",
      "link": r"unjobs\.org/vacancies/", "hint": "remote"},
-    {"name": "Devex", "url": "https://www.devex.com/jobs/search?query=Gaza",
-     "link": r"/jobs/[a-z0-9-]+-\d+", "hint": "gaza"},
-    {"name": "Idealist", "url": "https://www.idealist.org/en/jobs?q=Gaza",
-     "link": r"/en/(nonprofit|ngo)-job/", "hint": "gaza"},
-    {"name": "Idealist (Remote)", "url": "https://www.idealist.org/en/jobs?locationType=REMOTE&q=developer",
-     "link": r"/en/(nonprofit|ngo)-job/", "hint": "remote"},
-    {"name": "Global Health Council", "url": "https://globalhealth.org/jobs/",
-     "link": r"globalhealth\.org/(job|jobs)/[^/?#]+", "hint": None},
     {"name": "CORE Group", "url": "https://coregroup.org/jobs/",
      "link": r"coregroup\.org/(job|jobs|careers)/[^/?#]+", "hint": None},
-    {"name": "Indeed", "url": "https://www.indeed.com/jobs?q=Gaza&l=",
-     "link": r"/(rc/clk|viewjob|pagead/clk)\?", "hint": "gaza"},
-    {"name": "Indeed (Remote)", "url": "https://www.indeed.com/jobs?q=developer+worldwide&l=Remote",
-     "link": r"/(rc/clk|viewjob|pagead/clk)\?", "hint": "remote"},
-    {"name": "Glassdoor", "url": "https://www.glassdoor.com/Job/gaza-jobs-SRCH_KO0,4.htm",
-     "link": r"/job-listing/", "hint": "gaza"},
-    {"name": "SimplyHired", "url": "https://www.simplyhired.com/search?q=developer&l=remote",
-     "link": r"/job/", "hint": "remote"},
-    {"name": "CareerBuilder", "url": "https://www.careerbuilder.com/jobs?keywords=developer&location=remote",
-     "link": r"/job/[A-Za-z0-9]+", "hint": "remote"},
-    {"name": "Computerjobs.com", "url": "https://www.computerjobs.com/jobs?q=remote",
-     "link": r"/(job|jobs)/[^?#]+", "hint": "remote"},
-    {"name": "DC Jobs", "url": "https://www.dcjobs.com/jobs?q=remote",
-     "link": r"/(job|jobs)/[^?#]+", "hint": "remote"},
-    # ------- مواقع Remote إضافية (من طلبك)
+    # ------- مواقع Remote إضافية
     {"name": "StillOpen", "url": "https://stillopen.work/",
      "link": r"stillopen\.work/(jobs?|j)/", "hint": "remote"},
     {"name": "Twine", "url": "https://www.twine.net/jobs",
@@ -118,6 +96,23 @@ HTML_SOURCES = [
     # ضع هنا روابط Djoblik / Bab El Maal / Diaspire / Remoty / Sahla عندما تتأكد منها، مثال:
     # {"name": "Remoty", "url": "https://.../jobs", "link": r"/jobs?/", "hint": "remote"},
 ]
+
+# ---------------------------------------------------------------- Jobs.ps (فلسطين)
+JOBSPS_PAGES = [
+    {"name": "Jobs.ps (غزة)", "url": "https://www.jobs.ps/locations/gaza-jobs", "hint": "gaza", "pages": 3},
+    {"name": "Jobs.ps (عن بعد)", "url": "https://www.jobs.ps/search?location=330", "hint": "remote", "pages": 2},
+]
+
+# ---------------------------------------------------------------- Google for Jobs عبر JSearch
+# Indeed / Glassdoor / SimplyHired / CareerBuilder / Devex / Idealist تحظر سيرفرات GitHub مباشرة،
+# لذلك نقرأ وظائفها من فهرس Google for Jobs عبر JSearch (RapidAPI، خطة مجانية 200 طلب/شهر).
+# يحتاج سر JSEARCH_API_KEY. يعمل فقط عند موعد الإيميل (8 و18) ليبقى ضمن الحد المجاني:
+# طلبين × مرتين يومياً × 30 = 120 طلب شهرياً.
+JSEARCH_QUERIES = [
+    {"query": "jobs in Gaza, Palestine", "hint": "gaza"},
+    {"query": "remote software developer worldwide", "hint": "remote"},
+]
+JSEARCH_DATE_POSTED = "3days"
 
 # ---------------------------------------------------------------- شركات مستهدفة ⭐
 # البوت يجرب لوحات التوظيف الرسمية (Greenhouse / Lever / Ashby / Workable / Recruitee)
