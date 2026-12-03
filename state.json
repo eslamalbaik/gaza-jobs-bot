@@ -559,7 +559,10 @@
   "https://unjobs.org/vacancies/1796032911017": "2026-12-03",
   "https://unjobs.org/vacancies/1796014874160": "2026-12-03",
   "linkedin:4498134775": "2026-12-03",
-  "linkedin:4489644111": "2026-12-03"
+  "linkedin:4489644111": "2026-12-03",
+  "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d": "2026-12-03",
+  "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote": "2026-12-03",
+  "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote": "2026-12-03"
  },
  "pending": [
   {
@@ -597,13 +600,67 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Remote (Sr.) Sales Manager Germany (m/f/d)",
+   "url": "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Remote (Sr.) Sales Manager Germany (m/f/d) Austria Germany Spain +3 more €45k–59k/yr manager",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Product Marketing Manager - PostgreSQL(Remote)",
+   "url": "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Product Marketing Manager - PostgreSQL(Remote) Americas Bulgaria Bucharest +5 more Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Product Marketing Manager - MongoDB (Remote)",
+   "url": "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Product Marketing Manager - MongoDB (Remote) Worldwide Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-03T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 153,
+   "count": 133,
    "error": ""
   },
   "ReliefWeb": {
@@ -644,12 +701,12 @@
   "Jobs.ps (غزة)": {
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)"
+   "error": "RuntimeError: لم أجد وظائف في الصفحة. بداية الرد: Title: Just a moment... URL Source: https://www.jobs.ps/locations/gaza-jobs Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ![Image 1: Icon for www.jobs.ps](https://www.jobs.ps/favicon.ico) ## www.jobs.ps ## Performing secur"
   },
   "Jobs.ps (عن بعد)": {
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: لم أجد وظائف في الصفحة (ربما تغيّر تصميم Jobs.ps)"
+   "error": "RuntimeError: لم أجد وظائف في الصفحة. بداية الرد: Title: Just a moment... URL Source: https://www.jobs.ps/search?location=330 Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: ![Image 1: Icon for www.jobs.ps](https://www.jobs.ps/favicon.ico) ## www.jobs.ps ## Performing secur"
   },
   "UNjobs (بحث: Gaza)": {
    "ok": true,
