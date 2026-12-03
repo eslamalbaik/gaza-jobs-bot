@@ -34,6 +34,8 @@ jobs:
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
+          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
+          JSEARCH_FORCE: ${{ inputs.send_now && '1' || '' }}
         run: |
           if [ "${{ inputs.send_now }}" = "true" ]; then
             python -m jobbot.main --send-now
