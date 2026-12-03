@@ -181,3 +181,35 @@ def test_jsearch_parse(monkeypatch):
     jobs = sources.jsearch(H())
     assert jobs and jobs[0].source.startswith("Indeed") and jobs[0].remote
     assert classify(jobs[0])["where"] == "remote"
+
+
+def test_filter_fixes_from_first_real_run():
+    # logistics لم تعد تُصنّف برمجة (كانت تطابق gis)
+    assert classify(J(title="Finance and Logistics Associate, Gaza", hint="gaza"))["cat"] != "it"
+    assert classify(J(title="GIS Officer", location="Gaza", hint="gaza"))["cat"] == "it"
+    # وظيفة في القدس تذكر غزة في الوصف فقط → مرفوضة
+    assert classify(J(title="HEAD OF HR & FINANCE DEPARTMENT, JERUSALEM", hint="gaza",
+                      snippet="operates across the Gaza Strip and the West Bank")) is None
+    # مكان العمل غزة في الوصف → مقبولة
+    assert classify(J(title="Supervision Environmental Engineer", hint="gaza",
+                      snippet="Host entity country: State of Palestine Duty stations: Gaza (2)"))["where"] == "gaza"
+    # LinkedIn: وظيفة في ماليزيا فيها Global في العنوان → مرفوضة
+    assert classify(J(title="Manager, Global Data Governance", location="Bandar Sunway, Selangor, Malaysia",
+                      remote=True, hint="remote")) is None
+
+
+def test_reader_fallback_on_403(monkeypatch):
+    class Resp:
+        def __init__(self, code, text=""):
+            self.status_code, self.text = code, text
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise sources.requests.HTTPError(str(self.status_code))
+    calls = []
+    h = sources.Http()
+    def fake_get(url, **kw):
+        calls.append(url)
+        return Resp(403) if "r.jina.ai" not in url else Resp(200, JOBSPS_HTML)
+    monkeypatch.setattr(h.s, "get", fake_get)
+    jobs = sources.jobsps(h, {"name": "Jobs.ps (غزة)", "url": "https://www.jobs.ps/locations/gaza-jobs", "hint": "gaza", "pages": 1})
+    assert len(jobs) == 2 and calls[-1].startswith("https://r.jina.ai/https://www.jobs.ps/")
