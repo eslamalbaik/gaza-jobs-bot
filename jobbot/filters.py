@@ -11,6 +11,24 @@ def _has(text: str, words) -> bool:
     return any(w in text for w in words)
 
 
+def _has_word(text: str, words) -> bool:
+    """مطابقة كلمة كاملة للكلمات الإنجليزية (حتى لا تطابق gis كلمة logistics)."""
+    for w in words:
+        w = w.strip()
+        if re.search(r"[a-z]", w):
+            if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", text):
+                return True
+        elif w in text:
+            return True
+    return False
+
+
+OTHER_PLACES = ["jerusalem", "west bank", "ramallah", "nablus", "hebron", "bethlehem", "jenin",
+                "القدس", "الضفة", "رام الله", "نابلس", "الخليل", "بيت لحم", "جنين"]
+GAZA_DUTY = re.compile(r"(duty station|location|based in|work location|مكان العمل)[^.]{0,60}(gaza|غزة)", re.I)
+TITLE_REGIONS = ["worldwide", "anywhere", "emea", "mena", "middle east", "africa"]
+
+
 def _orgs_from_file(path="orgs.txt") -> list[str]:
     try:
         with open(path, encoding="utf-8") as f:
@@ -25,11 +43,13 @@ MY_ORGS = _orgs_from_file()
 def is_gaza(j: Job) -> bool:
     if j.trusted_gaza or j.source.startswith(("Facebook", "FB - ")):
         return True
-    head = f"{j.title} {j.location} {j.org}".lower()
+    head = f"{j.title} {j.location}".lower()
     if _has(head, config.GAZA_WORDS):
         return True
-    # ReliefWeb/مصادر فلسطين: نقبلها إذا ذُكرت غزة في أول الوصف (مكان العمل)
-    return j.hint == "gaza" and _has(j.snippet[:1500].lower(), config.GAZA_WORDS)
+    if _has(head, OTHER_PLACES):
+        return False                     # مكان العمل مذكور وهو ليس غزة
+    # ReliefWeb/UNjobs: نقبلها فقط إذا كان مكان العمل في الوصف غزة
+    return j.hint == "gaza" and bool(GAZA_DUTY.search(j.snippet[:2500]))
 
 
 def is_remote(j: Job) -> bool:
@@ -53,15 +73,15 @@ def remote_eligible(j: Job) -> bool:
     loc = loc.strip(" ,-/|")
     # موقع محدد بدولة/مدينة بدون إشارة لمنطقتنا → نرفض
     if loc:
-        return _has(j.title.lower(), config.REMOTE_OK_REGIONS)
+        return _has_word(j.title.lower(), TITLE_REGIONS)
     return _has(full[:2000], config.REMOTE_OK_REGIONS)
 
 
 def category(j: Job) -> str:
-    t = f" {j.title.lower()} "
-    if _has(t, config.IT_WORDS):
+    t = j.title.lower()
+    if _has_word(t, config.IT_WORDS):
         return "it"
-    return "ngo" if _has(t, config.NGO_WORDS) else "other"
+    return "ngo" if _has_word(t, config.NGO_WORDS) else "other"
 
 
 def is_my_org(j: Job) -> bool:

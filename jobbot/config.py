@@ -103,6 +103,9 @@ JOBSPS_PAGES = [
     {"name": "Jobs.ps (عن بعد)", "url": "https://www.jobs.ps/search?location=330", "hint": "remote", "pages": 2},
 ]
 
+# مواقع تحظر سيرفرات GitHub (403): نعيد قراءتها عبر خدمة r.jina.ai المجانية
+PROXY_FALLBACK_DOMAINS = ["jobs.ps"]
+
 # ---------------------------------------------------------------- Google for Jobs عبر JSearch
 # Indeed / Glassdoor / SimplyHired / CareerBuilder / Devex / Idealist تحظر سيرفرات GitHub مباشرة،
 # لذلك نقرأ وظائفها من فهرس Google for Jobs عبر JSearch (RapidAPI، خطة مجانية 200 طلب/شهر).

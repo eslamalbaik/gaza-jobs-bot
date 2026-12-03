@@ -80,12 +80,21 @@ class Http:
                 if r.status_code in (429, 999) and attempt == 0:
                     time.sleep(8)
                     continue
+                if r.status_code == 403 and any(d in url for d in config.PROXY_FALLBACK_DOMAINS):
+                    return self.via_reader(url)
                 r.raise_for_status()
                 return r
             except requests.RequestException as e:
                 last = e
                 time.sleep(2)
         raise last
+
+    def via_reader(self, url):
+        """بعض المواقع تحظر سيرفرات GitHub؛ نقرأ الصفحة عبر خدمة r.jina.ai المجانية."""
+        r = self.s.get("https://r.jina.ai/" + url, timeout=60,
+                       headers={"X-Return-Format": "html", "Accept": "text/html"})
+        r.raise_for_status()
+        return r
 
     def post_json(self, url, payload):
         r = self.s.post(url, json=payload, timeout=TIMEOUT)
