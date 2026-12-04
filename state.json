@@ -562,14 +562,65 @@
   "linkedin:4489644111": "2026-12-03",
   "https://stillopen.work/job/450082-roompricegenie-remote-sr-sales-manager-germany-m-f-d": "2026-12-03",
   "https://stillopen.work/job/450084-percona-product-marketing-manager-postgresql-remote": "2026-12-03",
-  "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote": "2026-12-03"
+  "https://stillopen.work/job/450085-percona-product-marketing-manager-mongodb-remote": "2026-12-03",
+  "https://jobs.ashbyhq.com/supabase/161645ae-4043-4af1-92c5-2bd0183dd4d6": "2026-12-04",
+  "https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2": "2026-12-04",
+  "https://jobs.ashbyhq.com/constructor/6088b9a0-1714-4ba3-9860-4622b0647d4f": "2026-12-04",
+  "https://remoteok.com/remote-jobs/remote-staff-software-engineer-freenome-1138495": "2026-12-04",
+  "https://remoteok.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470": "2026-12-04",
+  "https://remoteok.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469": "2026-12-04",
+  "https://jobicy.com/jobs/158808-ai-trainers-network-vietnamese": "2026-12-04",
+  "https://jobicy.com/jobs/158807-ai-trainers-network-uzbek": "2026-12-04",
+  "https://jobicy.com/jobs/158806-ai-trainers-network-ukrainian": "2026-12-04",
+  "https://jobicy.com/jobs/158805-ai-trainers-network-twi": "2026-12-04",
+  "https://jobicy.com/jobs/158804-ai-trainers-network-turkish": "2026-12-04",
+  "https://jobicy.com/jobs/158803-ai-trainers-network-thai": "2026-12-04",
+  "https://jobicy.com/jobs/158802-ai-trainers-network-tagalog": "2026-12-04",
+  "https://jobicy.com/jobs/158801-ai-trainers-network-swedish": "2026-12-04",
+  "https://jobicy.com/jobs/158809-ai-trainers-network-welsh": "2026-12-04",
+  "https://jobicy.com/jobs/158788-ai-trainers-network-maori": "2026-12-04",
+  "https://jobicy.com/jobs/158787-ai-trainers-network-malay": "2026-12-04",
+  "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian": "2026-12-04",
+  "https://jobicy.com/jobs/158797-ai-trainers-network-slovenian": "2026-12-04",
+  "https://jobicy.com/jobs/158796-ai-trainers-network-slovak": "2026-12-04",
+  "https://jobicy.com/jobs/158795-ai-trainers-network-serbian": "2026-12-04",
+  "https://jobicy.com/jobs/158793-ai-trainers-network-portuguese": "2026-12-04",
+  "https://jobicy.com/jobs/158792-ai-trainers-network-polish": "2026-12-04",
+  "https://jobicy.com/jobs/158791-ai-trainers-network-persian": "2026-12-04",
+  "https://jobicy.com/jobs/158790-ai-trainers-network-norwegian": "2026-12-04",
+  "https://jobicy.com/jobs/158789-ai-trainers-network-mongolian": "2026-12-04",
+  "https://jobicy.com/jobs/158799-ai-trainers-network-southeast-asia-talent-hub-ex-singapore-residents": "2026-12-04",
+  "https://jobicy.com/jobs/158743-ai-trainers-network-latvian": "2026-12-04",
+  "https://jobicy.com/jobs/158741-ai-trainers-network-lao": "2026-12-04",
+  "https://jobicy.com/jobs/158739-ai-trainers-network-kyrgyz": "2026-12-04",
+  "https://jobicy.com/jobs/158737-ai-trainers-network-italian": "2026-12-04",
+  "https://jobicy.com/jobs/158726-ai-trainers-network-hebrew": "2026-12-04",
+  "https://jobicy.com/jobs/158731-ai-trainers-network-hungarian": "2026-12-04",
+  "https://jobicy.com/jobs/154448-engineering-manager-emea-platform": "2026-12-04",
+  "https://jobicy.com/jobs/166705-frontend-software-engineer-2": "2026-12-04",
+  "https://jobicy.com/jobs/166702-engineering-manager-19": "2026-12-04",
+  "https://www.workingnomads.com/job/go/2032572": "2026-12-04",
+  "https://unjobs.org/vacancies/1796328063407": "2026-12-04",
+  "https://unjobs.org/vacancies/1796317243365": "2026-12-04",
+  "https://unjobs.org/vacancies/1796313910049": "2026-12-04",
+  "https://unjobs.org/vacancies/1796360498934": "2026-12-04",
+  "https://unjobs.org/vacancies/1796360472975": "2026-12-04",
+  "https://unjobs.org/vacancies/1796360467859": "2026-12-04",
+  "https://unjobs.org/vacancies/1796274061090": "2026-12-04",
+  "https://unjobs.org/vacancies/1796292065510": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics": "2026-12-04"
  },
  "pending": [],
- "last_slot": "2026-12-03T08",
+ "last_slot": "2026-12-04T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 127,
+   "count": 120,
    "error": ""
   },
   "ReliefWeb": {
@@ -579,7 +630,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 666,
+   "count": 668,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -594,7 +645,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 213,
+   "count": 239,
    "error": ""
   },
   "Working Nomads": {
@@ -649,7 +700,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 332,
+   "count": 349,
    "error": ""
   }
  }
