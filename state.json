@@ -614,33 +614,21 @@
   "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager": "2026-12-04",
   "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": "2026-12-04",
   "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics": "2026-12-04",
-  "linkedin:4495775976": "2026-12-04"
+  "linkedin:4495775976": "2026-12-04",
+  "linkedin:4496750698": "2026-12-04",
+  "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing-5": "2026-12-04",
+  "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead": "2026-12-04",
+  "https://unjobs.org/vacancies/1796149209931": "2026-12-04",
+  "https://unjobs.org/vacancies/1796149211932": "2026-12-04",
+  "https://unjobs.org/vacancies/1796383349290": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer": "2026-12-04"
  },
- "pending": [
-  {
-   "title": "Senior Data Analyst",
-   "url": "https://za.linkedin.com/jobs/view/senior-data-analyst-at-network-recruitment-4495775976",
-   "source": "LinkedIn",
-   "org": "Network Recruitment",
-   "location": "Stellenbosch, Western Cape, South Africa",
-   "posted": "2026-12-04",
-   "snippet": "",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "linkedin:4495775976",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-04T08",
+ "pending": [],
+ "last_slot": "2026-12-04T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 120,
+   "count": 140,
    "error": ""
   },
   "ReliefWeb": {
@@ -650,7 +638,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 667,
+   "count": 645,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -660,7 +648,7 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 60,
+   "count": 64,
    "error": ""
   },
   "Jobicy": {
@@ -670,7 +658,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 39,
+   "count": 38,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -720,7 +708,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 351,
+   "count": 357,
    "error": ""
   }
  }
