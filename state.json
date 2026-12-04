@@ -613,9 +613,29 @@
   "https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer": "2026-12-04",
   "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager": "2026-12-04",
   "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": "2026-12-04",
-  "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics": "2026-12-04"
+  "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics": "2026-12-04",
+  "linkedin:4495775976": "2026-12-04"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Data Analyst",
+   "url": "https://za.linkedin.com/jobs/view/senior-data-analyst-at-network-recruitment-4495775976",
+   "source": "LinkedIn",
+   "org": "Network Recruitment",
+   "location": "Stellenbosch, Western Cape, South Africa",
+   "posted": "2026-12-04",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4495775976",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-04T08",
  "health": {
   "LinkedIn": {
@@ -630,7 +650,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 668,
+   "count": 667,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -700,7 +720,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 349,
+   "count": 351,
    "error": ""
   }
  }
