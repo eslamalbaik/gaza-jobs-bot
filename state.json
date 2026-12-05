@@ -801,7 +801,8 @@
   "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
   "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
   "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
-  "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06"
+  "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "linkedin:4498869820": "2026-12-06"
  },
  "pending": [
   {
@@ -893,13 +894,31 @@
    "where": "remote",
    "cat": "it",
    "my_org": false
+  },
+  {
+   "title": "HR Officer Ref: 4422",
+   "url": "https://za.linkedin.com/jobs/view/hr-officer-ref-4422-at-executiveplacements-com-4498869820",
+   "source": "LinkedIn",
+   "org": "ExecutivePlacements.com",
+   "location": "Johannesburg, Gauteng, South Africa",
+   "posted": "2026-12-05",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4498869820",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-05T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 101,
+   "count": 109,
    "error": ""
   },
   "ReliefWeb": {
