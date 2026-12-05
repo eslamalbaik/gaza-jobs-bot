@@ -796,14 +796,110 @@
   "https://unjobs.org/vacancies/1796446933184": "2026-12-05",
   "https://unjobs.org/vacancies/1796356866011": "2026-12-05",
   "https://unjobs.org/vacancies/1796360494415": "2026-12-05",
-  "https://unjobs.org/vacancies/1796400078978": "2026-12-05"
+  "https://unjobs.org/vacancies/1796400078978": "2026-12-05",
+  "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Marketing Operations Program Manager",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Stripe",
+   "location": "Anywhere in the World",
+   "posted": "Sat, 05 Dec 2026",
+   "snippet": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Ou",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Sr. Staff Software Engineer, Notifications & Growth Platform",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Pinterest",
+   "location": "Anywhere in the World",
+   "posted": "Sat, 05 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to creat",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Director of Engineering, Database Excellence",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "GitLab",
+   "location": "Anywhere in the World",
+   "posted": "Sat, 05 Dec 2026",
+   "snippet": "Headquarters: Remote, Canada; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Sr. Staff Software Engineer, Data Product Platform",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Pinterest",
+   "location": "Anywhere in the World",
+   "posted": "Sat, 05 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to creat",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Senior Data Scientist, Ads",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Reddit",
+   "location": "Anywhere in the World",
+   "posted": "Sat, 05 Dec 2026",
+   "snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-05T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 93,
+   "count": 101,
    "error": ""
   },
   "ReliefWeb": {
@@ -883,7 +979,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 371,
+   "count": 377,
    "error": ""
   }
  }
