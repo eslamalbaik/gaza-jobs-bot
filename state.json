@@ -791,51 +791,19 @@
   "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-05",
   "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-05",
   "https://jobicy.com/jobs/167520-fullstack-software-engineer": "2026-12-05",
-  "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea": "2026-12-05"
+  "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea": "2026-12-05",
+  "https://unjobs.org/vacancies/1796360527137": "2026-12-05",
+  "https://unjobs.org/vacancies/1796446933184": "2026-12-05",
+  "https://unjobs.org/vacancies/1796356866011": "2026-12-05",
+  "https://unjobs.org/vacancies/1796360494415": "2026-12-05",
+  "https://unjobs.org/vacancies/1796400078978": "2026-12-05"
  },
- "pending": [
-  {
-   "title": "Fullstack Software Engineer",
-   "url": "https://jobicy.com/jobs/167520-fullstack-software-engineer",
-   "source": "Jobicy",
-   "org": "Amplemarket",
-   "location": "EMEA,  LATAM",
-   "posted": "2026-12-05",
-   "snippet": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/167520-fullstack-software-engineer",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Regional Immigration Fulfillment Manager, EMEA",
-   "url": "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea",
-   "source": "Jobicy",
-   "org": "Manifest Law",
-   "location": "EMEA",
-   "posted": "2026-12-05",
-   "snippet": "About Manifest Manifest Law is one of the first AI-native corporate immigration firms, and one of the fastest-growing — proof that immigration professionals want to work this way. We handle sophisticated, high-stakes matters for global companies, with technology that removes the busywork rather than",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-05T08",
+ "pending": [],
+ "last_slot": "2026-12-05T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 111,
+   "count": 93,
    "error": ""
   },
   "ReliefWeb": {
@@ -915,7 +883,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 373,
+   "count": 371,
    "error": ""
   }
  }
