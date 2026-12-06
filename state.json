@@ -802,7 +802,10 @@
   "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
   "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
   "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
-  "linkedin:4498869820": "2026-12-06"
+  "linkedin:4498869820": "2026-12-06",
+  "https://remoteok.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588": "2026-12-06",
+  "https://remoteok.com/remote-jobs/remote-consultant-ae-talkspace-1138587": "2026-12-06",
+  "https://remoteok.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586": "2026-12-06"
  },
  "pending": [
   {
@@ -912,6 +915,66 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Senior Client Account Manager App Dev, APAC",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+   "source": "RemoteOK",
+   "org": "Reddit",
+   "location": "Asia",
+   "posted": "2026-12-05",
+   "snippet": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximate",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "sales"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Consultant AE",
+   "url": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+   "source": "RemoteOK",
+   "org": "Talkspace",
+   "location": "Worldwide",
+   "posted": "2026-12-05",
+   "snippet": "Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! We are looking for a Director of C",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "sales"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Consultant Engagement Manager",
+   "url": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
+   "source": "RemoteOK",
+   "org": "Talkspace",
+   "location": "Worldwide",
+   "posted": "2026-12-05",
+   "snippet": "Our mission at Talkspace is to help people heal. To get there, we need exceptionally passionate, bright, and motivated people. Want to help over one million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone! We are looking for a Director of C",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "sales"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-05T18",
@@ -943,7 +1006,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 248,
+   "count": 247,
    "error": ""
   },
   "Working Nomads": {
@@ -998,7 +1061,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 377,
+   "count": 378,
    "error": ""
   }
  }
