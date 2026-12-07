@@ -836,14 +836,53 @@
   "https://unjobs.org/vacancies/1796519220773": "2026-12-06",
   "https://unjobs.org/vacancies/1796301475460": "2026-12-06",
   "linkedin:4498935916": "2026-12-06",
-  "https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06"
+  "https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
+  "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance": "2026-12-07",
+  "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia": "2026-12-07"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Software Engineer, Remote Vehicle Assistance",
+   "url": "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior Software Engineer, Remote Vehicle Assistance Singapore senior",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Brand Manager, Social Commerce : Remote - Australia",
+   "url": "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Brand Manager, Social Commerce : Remote - Australia Australia Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-06T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 95,
+   "count": 85,
    "error": ""
   },
   "ReliefWeb": {
