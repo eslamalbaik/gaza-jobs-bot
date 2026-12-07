@@ -838,51 +838,27 @@
   "linkedin:4498935916": "2026-12-06",
   "https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-06",
   "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance": "2026-12-07",
-  "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia": "2026-12-07"
+  "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia": "2026-12-07",
+  "linkedin:4495470873": "2026-12-07",
+  "https://job-boards.greenhouse.io/canonical/jobs/8456180": "2026-12-07",
+  "https://tether.recruitee.com/o/blockchain-defi-partnerships-manager-rwas-100-remote": "2026-12-07",
+  "https://tether.recruitee.com/o/executive-assistant-100-remote-3": "2026-12-07",
+  "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676": "2026-12-07",
+  "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking": "2026-12-07",
+  "https://jobicy.com/jobs/167817-field-partner-marketing-manager-emea": "2026-12-07",
+  "https://jobicy.com/jobs/159377-aws-partner-marketing-manager": "2026-12-07",
+  "https://unjobs.org/vacancies/1796619653674": "2026-12-07",
+  "https://unjobs.org/vacancies/1796601312510": "2026-12-07",
+  "https://unjobs.org/vacancies/1796642500258": "2026-12-07",
+  "https://unjobs.org/vacancies/1796619633327": "2026-12-07",
+  "https://stillopen.work/job/457543-tether-operations-limited-blockchain-defi-partnerships-manager-rwas-10": "2026-12-07"
  },
- "pending": [
-  {
-   "title": "Senior Software Engineer, Remote Vehicle Assistance",
-   "url": "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Senior Software Engineer, Remote Vehicle Assistance Singapore senior",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/456858-motional-senior-software-engineer-remote-vehicle-assistance",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Brand Manager, Social Commerce : Remote - Australia",
-   "url": "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Brand Manager, Social Commerce : Remote - Australia Australia Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/456845-rocketams-brand-manager-social-commerce-remote-australia",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-06T18",
+ "pending": [],
+ "last_slot": "2026-12-07T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 85,
+   "count": 111,
    "error": ""
   },
   "ReliefWeb": {
@@ -892,12 +868,12 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 647,
+   "count": 648,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
    "ok": true,
-   "count": 99,
+   "count": 100,
    "error": ""
   },
   "Remotive": {
@@ -907,7 +883,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 250,
+   "count": 258,
    "error": ""
   },
   "Working Nomads": {
@@ -962,7 +938,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 389,
+   "count": 383,
    "error": ""
   }
  }
