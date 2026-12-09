@@ -910,14 +910,205 @@
   "https://unjobs.org/vacancies/1796792460756": "2026-12-09",
   "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
   "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
-  "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09"
+  "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "linkedin:4499325903": "2026-12-09",
+  "linkedin:4499332703": "2026-12-09",
+  "https://tether.recruitee.com/o/senior-business-analyst-mining-100-remote-6": "2026-12-09",
+  "https://stillopen.work/job/465135-businessolver-product-marketing-manager-remote": "2026-12-09",
+  "https://stillopen.work/job/464867-businessolver-product-manager-internship-accounting-majors-remote": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Full Stack Developer",
+   "url": "https://za.linkedin.com/jobs/view/senior-full-stack-developer-at-eyecarepro-4499325903",
+   "source": "LinkedIn",
+   "org": "EyeCarePro",
+   "location": "Cape Town, Western Cape, South Africa",
+   "posted": "2026-12-09",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4499325903",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Full Stack Developer",
+   "url": "https://za.linkedin.com/jobs/view/full-stack-developer-at-eyecarepro-4499332703",
+   "source": "LinkedIn",
+   "org": "EyeCarePro",
+   "location": "Cape Town, Western Cape, South Africa",
+   "posted": "2026-12-09",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4499332703",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Senior Business Analyst Mining (100% remote)",
+   "url": "https://tether.recruitee.com/o/senior-business-analyst-mining-100-remote-6",
+   "source": "Tether (Recruitee)",
+   "org": "Tether",
+   "location": "Remote job, Remote",
+   "posted": "2026-06-10",
+   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": true,
+   "tags": [],
+   "id": "https://tether.recruitee.com/o/senior-business-analyst-mining-100-remote-6",
+   "where": "remote",
+   "cat": "other",
+   "my_org": false
+  },
+  {
+   "title": "Product Marketing Manager (Remote)",
+   "url": "https://stillopen.work/job/465135-businessolver-product-marketing-manager-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Product Marketing Manager (Remote) United States $110k–150k/yr Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/465135-businessolver-product-marketing-manager-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Product Manager Internship, Accounting Majors (Remote)",
+   "url": "https://stillopen.work/job/464867-businessolver-product-manager-internship-accounting-majors-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Product Manager Internship, Accounting Majors (Remote) United States $23/hr Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/464867-businessolver-product-manager-internship-accounting-majors-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Staff Strategic Operations Program Manager - GTM",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Mercury",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 09 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Until November 18, 1883, American railroads ran on dozens of local times. Noon in Chicago was 12:31 in Pittsburgh, and every railroad kept its own clock, so schedules collided and connections failed",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/mercury-staff-strategic-operations-program-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Software Engineer - Product",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Mercury",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 09 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the trim tab emerges as a",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "People Project Manager - Change Management and Enablement",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Stripe",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 09 Dec 2026",
+   "snippet": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Ou",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/stripe-people-project-manager-change-management-and-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Security Software Engineer",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Tailscale",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 09 Dec 2026",
+   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Staff Software Engineer, Ads Agent Infra",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Pinterest",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 09 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to creat",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-09T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 119,
+   "count": 130,
    "error": ""
   },
   "ReliefWeb": {
@@ -927,7 +1118,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 647,
+   "count": 639,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -947,7 +1138,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 21,
+   "count": 23,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -961,14 +1152,14 @@
    "error": ""
   },
   "UNjobs (بحث: Gaza)": {
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://unjobs.org/search/Gaza"
   },
   "UNjobs (Remote / Home-based)": {
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://unjobs.org/duty_stations/home-based"
   },
   "CORE Group": {
    "ok": true,
@@ -997,7 +1188,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 404,
+   "count": 411,
    "error": ""
   }
  }
