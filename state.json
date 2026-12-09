@@ -890,143 +890,34 @@
   "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor": "2026-12-09",
   "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
   "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
-  "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09"
+  "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://jobs.ashbyhq.com/constructor/518174b1-6910-4ad1-8993-0e47a2c06d70": "2026-12-09",
+  "https://unjobs.org/vacancies/1796793071203": "2026-12-09",
+  "https://unjobs.org/vacancies/1796810439545": "2026-12-09",
+  "https://unjobs.org/vacancies/1796706070026": "2026-12-09",
+  "https://unjobs.org/vacancies/1796706512071": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792433029": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792450286": "2026-12-09",
+  "https://unjobs.org/vacancies/1796817645106": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792504866": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792482150": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792477967": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792471895": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792469456": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792467762": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792469243": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792469019": "2026-12-09",
+  "https://unjobs.org/vacancies/1796792460756": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer-ml-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09"
  },
- "pending": [
-  {
-   "title": "APAC Sales & Partnerships Manager",
-   "url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
-   "source": "RemoteOK",
-   "org": "Pulse iD",
-   "location": "Asia",
-   "posted": "2026-12-07",
-   "snippet": "About Pulse Pulse is a global technology business delivering innovative loyalty, rewards and commerce solutions that help businesses strengthen customer engagement, unlock new revenue opportunities and deliver greater value to their customers. We work with financial institutions, telecommunications ",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [
-    "sales"
-   ],
-   "id": "https://remoteok.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Staff Product Manager Firefox Enterprise, Remote France, Home Based",
-   "url": "https://unjobs.org/vacancies/1796754017469",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "Mozilla",
-   "location": "",
-   "posted": "",
-   "snippet": "Staff Product Manager Firefox Enterprise, Remote France, Home Based Mozilla Updated: 2026-12-08T18:42:05Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1796754017469",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Maintenance Operations Manager - Full Remote",
-   "url": "https://stillopen.work/job/463088-cube-care-maintenance-operations-manager-full-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Maintenance Operations Manager - Full Remote Philippines manager",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/463088-cube-care-maintenance-operations-manager-full-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Remote Lactation Consultant (IBCLC) Contractor",
-   "url": "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Remote Lactation Consultant (IBCLC) Contractor United States Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Data Scientist, Platform",
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (Full-Stack)",
-   "org": "Coinbase",
-   "location": "Anywhere in the World",
-   "posted": "Tue, 08 Dec 2026",
-   "snippet": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear control",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Senior Software Engineer - Treasury",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (Full-Stack)",
-   "org": "Mercury",
-   "location": "Anywhere in the World",
-   "posted": "Tue, 08 Dec 2026",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. They invited individual",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Release Manager",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (Full-Stack)",
-   "org": "Tailscale",
-   "location": "Anywhere in the World",
-   "posted": "Tue, 08 Dec 2026",
-   "snippet": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We en",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-08T18",
+ "pending": [],
+ "last_slot": "2026-12-09T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 104,
+   "count": 119,
    "error": ""
   },
   "ReliefWeb": {
@@ -1046,7 +937,7 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 60,
+   "count": 52,
    "error": ""
   },
   "Jobicy": {
@@ -1056,7 +947,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38,
+   "count": 21,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1096,7 +987,7 @@
   },
   "Emploitic (Télétravail)": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   "We Work Remotely (Programming)": {
@@ -1106,7 +997,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 407,
+   "count": 404,
    "error": ""
   }
  }
