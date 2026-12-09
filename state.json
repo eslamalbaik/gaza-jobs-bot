@@ -883,14 +883,150 @@
   "https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08",
   "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08",
   "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08",
-  "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08"
+  "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-08",
+  "https://remoteok.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731": "2026-12-09",
+  "https://unjobs.org/vacancies/1796754017469": "2026-12-09",
+  "https://stillopen.work/job/463088-cube-care-maintenance-operations-manager-full-remote": "2026-12-09",
+  "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09",
+  "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-09"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "APAC Sales & Partnerships Manager",
+   "url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
+   "source": "RemoteOK",
+   "org": "Pulse iD",
+   "location": "Asia",
+   "posted": "2026-12-07",
+   "snippet": "About Pulse Pulse is a global technology business delivering innovative loyalty, rewards and commerce solutions that help businesses strengthen customer engagement, unlock new revenue opportunities and deliver greater value to their customers. We work with financial institutions, telecommunications ",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "sales"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Staff Product Manager Firefox Enterprise, Remote France, Home Based",
+   "url": "https://unjobs.org/vacancies/1796754017469",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "Mozilla",
+   "location": "",
+   "posted": "",
+   "snippet": "Staff Product Manager Firefox Enterprise, Remote France, Home Based Mozilla Updated: 2026-12-08T18:42:05Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1796754017469",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Maintenance Operations Manager - Full Remote",
+   "url": "https://stillopen.work/job/463088-cube-care-maintenance-operations-manager-full-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Maintenance Operations Manager - Full Remote Philippines manager",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/463088-cube-care-maintenance-operations-manager-full-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Remote Lactation Consultant (IBCLC) Contractor",
+   "url": "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Remote Lactation Consultant (IBCLC) Contractor United States Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/462935-nadia-care-remote-lactation-consultant-ibclc-contractor",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Senior Data Scientist, Platform",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Coinbase",
+   "location": "Anywhere in the World",
+   "posted": "Tue, 08 Dec 2026",
+   "snippet": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear control",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Senior Software Engineer - Treasury",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Mercury",
+   "location": "Anywhere in the World",
+   "posted": "Tue, 08 Dec 2026",
+   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. They invited individual",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Release Manager",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Tailscale",
+   "location": "Anywhere in the World",
+   "posted": "Tue, 08 Dec 2026",
+   "snippet": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We en",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-08T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 88,
+   "count": 104,
    "error": ""
   },
   "ReliefWeb": {
@@ -900,7 +1036,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 649,
+   "count": 647,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -920,7 +1056,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 37,
+   "count": 38,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -970,7 +1106,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 400,
+   "count": 407,
    "error": ""
   }
  }
