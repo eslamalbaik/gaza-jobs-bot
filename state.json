@@ -934,14 +934,37 @@
   "https://unjobs.org/vacancies/1796835654680": "2026-12-10",
   "https://unjobs.org/vacancies/1796706035475": "2026-12-10",
   "https://unjobs.org/vacancies/1796742657847": "2026-12-10",
-  "https://unjobs.org/vacancies/1796742644858": "2026-12-10"
+  "https://unjobs.org/vacancies/1796742644858": "2026-12-10",
+  "https://remoteok.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807": "2026-12-11",
+  "https://jobicy.com/jobs/168393-engineering-manager-rewards": "2026-12-11",
+  "https://jobicy.com/jobs/168284-director-channels-global-systems-integrators-emea": "2026-12-11",
+  "https://www.workingnomads.com/job/go/2087212": "2026-12-11",
+  "https://www.workingnomads.com/job/go/2087194": "2026-12-11",
+  "https://www.workingnomads.com/job/go/2087124": "2026-12-11",
+  "https://unjobs.org/vacancies/1796922065298": "2026-12-11",
+  "https://unjobs.org/vacancies/1796922059362": "2026-12-11",
+  "https://unjobs.org/vacancies/1796878882936": "2026-12-11",
+  "https://unjobs.org/vacancies/1796878882454": "2026-12-11",
+  "https://unjobs.org/vacancies/1796878881637": "2026-12-11",
+  "https://unjobs.org/vacancies/1796878890548": "2026-12-11",
+  "https://unjobs.org/vacancies/1796879337059": "2026-12-11",
+  "https://unjobs.org/vacancies/1796904073303": "2026-12-11",
+  "https://stillopen.work/job/468744-gsb-solutions-java-backend-remote-in-mexico": "2026-12-11",
+  "https://stillopen.work/job/468745-gsb-solutions-senior-frontend-engineer-angular-remote-in-mexico": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/6sense-staff-software-engineer-data-platform-entity-resolution?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/twilio-senior-engineering-manager-verification-and-agent-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-resilience-engineering-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/mixpanel-renewals-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/pinterest-engineering-manager-ii-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11",
+  "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-11"
  },
  "pending": [],
- "last_slot": "2026-12-10T08",
+ "last_slot": "2026-12-10T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 98,
+   "count": 119,
    "error": ""
   },
   "ReliefWeb": {
@@ -951,7 +974,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 640,
+   "count": 638,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -961,17 +984,17 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 52,
+   "count": 56,
    "error": ""
   },
   "Jobicy": {
    "ok": true,
-   "count": 250,
+   "count": 249,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 23,
+   "count": 41,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1021,7 +1044,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 413,
+   "count": 421,
    "error": ""
   }
  }
