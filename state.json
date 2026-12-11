@@ -975,14 +975,32 @@
   "https://unjobs.org/vacancies/1796965262299": "2026-12-11",
   "https://unjobs.org/vacancies/1796918470792": "2026-12-11",
   "https://unjobs.org/vacancies/1796961659621": "2026-12-11",
-  "https://unjobs.org/vacancies/1796951793244": "2026-12-11"
+  "https://unjobs.org/vacancies/1796951793244": "2026-12-11",
+  "linkedin:4492977083": "2026-12-12",
+  "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking": "2026-12-12",
+  "https://jobicy.com/jobs/168518-customer-success-manager-elai-contractor-central-eastern-europe": "2026-12-12",
+  "https://jobicy.com/jobs/168506-growth-manager-geo-aeo": "2026-12-12",
+  "https://jobicy.com/jobs/168505-senior-manager-demand-generation": "2026-12-12",
+  "https://jobicy.com/jobs/168504-software-engineer-19": "2026-12-12",
+  "https://jobicy.com/jobs/168500-senior-manager-content-brand": "2026-12-12",
+  "https://jobicy.com/jobs/168499-people-systems-payroll-analyst": "2026-12-12",
+  "https://jobicy.com/jobs/168498-senior-director-emergency-cash-fundraising-and-gtm": "2026-12-12",
+  "https://unjobs.org/vacancies/1797013305049": "2026-12-12",
+  "https://unjobs.org/vacancies/1797024731970": "2026-12-12",
+  "https://unjobs.org/vacancies/1797024738711": "2026-12-12",
+  "https://stillopen.work/job/472490-infuse-middle-project-manager-remote-contract": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager-auto-lending-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/twilio-senior-manager-software-engineering-ola?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12"
  },
  "pending": [],
- "last_slot": "2026-12-11T08",
+ "last_slot": "2026-12-11T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 88,
+   "count": 95,
    "error": ""
   },
   "ReliefWeb": {
@@ -1007,7 +1025,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 224,
+   "count": 234,
    "error": ""
   },
   "Working Nomads": {
@@ -1062,7 +1080,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 413,
+   "count": 424,
    "error": ""
   }
  }
