@@ -993,14 +993,20 @@
   "https://weworkremotely.com/remote-jobs/instacart-senior-ai-applications-engineer-finance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
   "https://weworkremotely.com/remote-jobs/upstart-senior-technical-program-manager-auto-lending-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
   "https://weworkremotely.com/remote-jobs/twilio-senior-manager-software-engineering-ola?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
-  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12"
+  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-batch-processing-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://unjobs.org/vacancies/1796954974300": "2026-12-12",
+  "https://unjobs.org/vacancies/1797054075256": "2026-12-12",
+  "https://unjobs.org/vacancies/1797055222347": "2026-12-12",
+  "https://unjobs.org/vacancies/1797051683467": "2026-12-12",
+  "https://unjobs.org/vacancies/1797051680889": "2026-12-12",
+  "https://unjobs.org/vacancies/1797051669310": "2026-12-12"
  },
  "pending": [],
- "last_slot": "2026-12-11T18",
+ "last_slot": "2026-12-12T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 95,
+   "count": 82,
    "error": ""
   },
   "ReliefWeb": {
@@ -1025,7 +1031,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 234,
+   "count": 225,
    "error": ""
   },
   "Working Nomads": {
@@ -1080,7 +1086,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 424,
+   "count": 423,
    "error": ""
   }
  }
