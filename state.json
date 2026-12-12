@@ -999,14 +999,31 @@
   "https://unjobs.org/vacancies/1797055222347": "2026-12-12",
   "https://unjobs.org/vacancies/1797051683467": "2026-12-12",
   "https://unjobs.org/vacancies/1797051680889": "2026-12-12",
-  "https://unjobs.org/vacancies/1797051669310": "2026-12-12"
+  "https://unjobs.org/vacancies/1797051669310": "2026-12-12",
+  "https://jobicy.com/jobs/168593-senior-implementation-consultant-emea": "2026-12-12",
+  "https://unjobs.org/vacancies/1796979441312": "2026-12-12",
+  "https://unjobs.org/vacancies/1797054886969": "2026-12-12",
+  "https://unjobs.org/vacancies/1797054875738": "2026-12-12",
+  "https://unjobs.org/vacancies/1796990467965": "2026-12-12",
+  "https://unjobs.org/vacancies/1797004864131": "2026-12-12",
+  "https://unjobs.org/vacancies/1796967720143": "2026-12-12",
+  "https://unjobs.org/vacancies/1796967601849": "2026-12-12",
+  "https://unjobs.org/vacancies/1797051456551": "2026-12-12",
+  "https://unjobs.org/vacancies/1797051456965": "2026-12-12",
+  "https://unjobs.org/vacancies/1797069625888": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-risk-ml-and-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-merchant-pricing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12",
+  "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-12"
  },
  "pending": [],
- "last_slot": "2026-12-12T08",
+ "last_slot": "2026-12-12T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 82,
+   "count": 135,
    "error": ""
   },
   "ReliefWeb": {
@@ -1026,17 +1043,17 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 52,
+   "count": 48,
    "error": ""
   },
   "Jobicy": {
    "ok": true,
-   "count": 225,
+   "count": 222,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 39,
+   "count": 38,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1086,7 +1103,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 423,
+   "count": 438,
    "error": ""
   }
  }
