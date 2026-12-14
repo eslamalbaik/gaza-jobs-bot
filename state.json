@@ -1052,123 +1052,30 @@
   "https://unjobs.org/vacancies/1797186437186": "2026-12-14",
   "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote": "2026-12-14",
   "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers": "2026-12-14",
-  "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote": "2026-12-14"
+  "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote": "2026-12-14",
+  "linkedin:4499969455": "2026-12-15",
+  "https://tether.recruitee.com/o/head-of-ai-expansion-7": "2026-12-15",
+  "https://jobicy.com/jobs/168866-manager-of-implementations-high-touch-emea-2": "2026-12-15",
+  "https://jobicy.com/jobs/168860-data-center-supply-chain-manager-emea-3": "2026-12-15",
+  "https://jobicy.com/jobs/161762-senior-product-marketing-manager-m-f-d": "2026-12-15",
+  "https://jobicy.com/jobs/161720-senior-compliance-manager-derivatives-trade-reporting": "2026-12-15",
+  "https://www.workingnomads.com/job/go/2097825": "2026-12-15",
+  "https://unjobs.org/vacancies/1797267659901": "2026-12-15",
+  "https://unjobs.org/vacancies/1797272522556": "2026-12-15",
+  "https://unjobs.org/vacancies/1797276879152": "2026-12-15",
+  "https://unjobs.org/vacancies/1797249661877": "2026-12-15",
+  "https://unjobs.org/vacancies/1797250445033": "2026-12-15",
+  "https://unjobs.org/vacancies/1797235732823": "2026-12-15",
+  "https://unjobs.org/vacancies/1797235732646": "2026-12-15",
+  "https://unjobs.org/vacancies/1797235731906": "2026-12-15",
+  "https://unjobs.org/vacancies/1797235731449": "2026-12-15"
  },
- "pending": [
-  {
-   "title": "Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant",
-   "url": "https://unjobs.org/vacancies/1797224494237",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "ITU - International Telecommunication Union",
-   "location": "",
-   "posted": "",
-   "snippet": "Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant ITU - International Telecommunication Union Updated: 2026-12-14T05:01:52Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797224494237",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Roster - Cybersecurity Programme Consultant",
-   "url": "https://unjobs.org/vacancies/1797224493949",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "ITU - International Telecommunication Union",
-   "location": "",
-   "posted": "",
-   "snippet": "Roster - Cybersecurity Programme Consultant ITU - International Telecommunication Union Updated: 2026-12-14T05:01:50Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797224493949",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Development Officer, Remote based in The Netherlands, Germany or UK",
-   "url": "https://unjobs.org/vacancies/1797186437186",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "international-detention-coalition",
-   "location": "",
-   "posted": "",
-   "snippet": "Development Officer, Remote based in The Netherlands, Germany or UK international-detention-coalition Updated: 2026-12-13T18:35:10Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797186437186",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Customer Care & Operations Coordinator | Dayshift | Remote",
-   "url": "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Customer Care & Operations Coordinator | Dayshift | Remote Philippines Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Recruitment Officer supporting Simon Fraser University, Canada - Remote in USA",
-   "url": "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Senior Recruitment Officer supporting Simon Fraser University, Canada - Remote in USA United States $83k–87k/yr senior Travel up to 40%",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)",
-   "url": "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote) Turkey $2,500–5,000/mo senior",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-13T18",
+ "pending": [],
+ "last_slot": "2026-12-14T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 126,
+   "count": 103,
    "error": ""
   },
   "ReliefWeb": {
@@ -1178,7 +1085,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 635,
+   "count": 634,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1193,12 +1100,12 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 226,
+   "count": 230,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 37,
+   "count": 38,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1248,7 +1155,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 438,
+   "count": 420,
    "error": ""
   }
  }
