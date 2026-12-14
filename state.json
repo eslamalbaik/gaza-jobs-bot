@@ -1046,14 +1046,129 @@
   "https://unjobs.org/vacancies/1797138117793": "2026-12-13",
   "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ai-science-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-13",
   "https://weworkremotely.com/remote-jobs/twilio-manager-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-13",
-  "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-13"
+  "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-agentic-ads-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-13",
+  "https://unjobs.org/vacancies/1797224494237": "2026-12-14",
+  "https://unjobs.org/vacancies/1797224493949": "2026-12-14",
+  "https://unjobs.org/vacancies/1797186437186": "2026-12-14",
+  "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote": "2026-12-14",
+  "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers": "2026-12-14",
+  "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote": "2026-12-14"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant",
+   "url": "https://unjobs.org/vacancies/1797224494237",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "ITU - International Telecommunication Union",
+   "location": "",
+   "posted": "",
+   "snippet": "Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant ITU - International Telecommunication Union Updated: 2026-12-14T05:01:52Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797224494237",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Roster - Cybersecurity Programme Consultant",
+   "url": "https://unjobs.org/vacancies/1797224493949",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "ITU - International Telecommunication Union",
+   "location": "",
+   "posted": "",
+   "snippet": "Roster - Cybersecurity Programme Consultant ITU - International Telecommunication Union Updated: 2026-12-14T05:01:50Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797224493949",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Development Officer, Remote based in The Netherlands, Germany or UK",
+   "url": "https://unjobs.org/vacancies/1797186437186",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "international-detention-coalition",
+   "location": "",
+   "posted": "",
+   "snippet": "Development Officer, Remote based in The Netherlands, Germany or UK international-detention-coalition Updated: 2026-12-13T18:35:10Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797186437186",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Customer Care & Operations Coordinator | Dayshift | Remote",
+   "url": "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Customer Care & Operations Coordinator | Dayshift | Remote Philippines Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/473774-zigzag-customer-care-operations-coordinator-dayshift-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Senior Recruitment Officer supporting Simon Fraser University, Canada - Remote in USA",
+   "url": "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior Recruitment Officer supporting Simon Fraser University, Canada - Remote in USA United States $83k–87k/yr senior Travel up to 40%",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/473772-grok-global-senior-recruitment-officer-supporting-simon-fraser-univers",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)",
+   "url": "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior AI Agent Engineer, Multi-Agent Systems (100% Remote) Turkey $2,500–5,000/mo senior",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/473665-powerprozesse-senior-ai-agent-engineer-multi-agent-systems-100-remote",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-13T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 120,
+   "count": 126,
    "error": ""
   },
   "ReliefWeb": {
@@ -1078,7 +1193,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 232,
+   "count": 226,
    "error": ""
   },
   "Working Nomads": {
@@ -1097,14 +1212,14 @@
    "error": ""
   },
   "UNjobs (بحث: Gaza)": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://unjobs.org/search/Gaza"
+   "ok": true,
+   "count": 25,
+   "error": ""
   },
   "UNjobs (Remote / Home-based)": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://unjobs.org/duty_stations/home-based"
+   "ok": true,
+   "count": 25,
+   "error": ""
   },
   "CORE Group": {
    "ok": true,
@@ -1133,7 +1248,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 441,
+   "count": 438,
    "error": ""
   }
  }
