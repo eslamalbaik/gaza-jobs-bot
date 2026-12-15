@@ -1068,14 +1068,36 @@
   "https://unjobs.org/vacancies/1797235732823": "2026-12-15",
   "https://unjobs.org/vacancies/1797235732646": "2026-12-15",
   "https://unjobs.org/vacancies/1797235731906": "2026-12-15",
-  "https://unjobs.org/vacancies/1797235731449": "2026-12-15"
+  "https://unjobs.org/vacancies/1797235731449": "2026-12-15",
+  "https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01": "2026-12-15",
+  "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance": "2026-12-15",
+  "https://remoteok.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940": "2026-12-15",
+  "https://remoteok.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918": "2026-12-15",
+  "https://jobicy.com/jobs/162225-senior-field-marketing-manager-emea": "2026-12-15",
+  "https://jobicy.com/jobs/162090-manager-sales-development-emea": "2026-12-15",
+  "https://www.workingnomads.com/job/go/2099805": "2026-12-15",
+  "https://unjobs.org/vacancies/1797350449155": "2026-12-15",
+  "https://unjobs.org/vacancies/1797344876381": "2026-12-15",
+  "https://unjobs.org/vacancies/1797277572115": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310839805": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310855018": "2026-12-15",
+  "https://unjobs.org/vacancies/1797311026892": "2026-12-15",
+  "https://unjobs.org/vacancies/1797311031403": "2026-12-15",
+  "https://unjobs.org/vacancies/1797311033118": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310929928": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310914803": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310913517": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310909787": "2026-12-15",
+  "https://unjobs.org/vacancies/1797310895887": "2026-12-15",
+  "https://stillopen.work/job/478095-ennoble-care-hospice-intake-nurse-coordinator-remote": "2026-12-15",
+  "https://stillopen.work/job/477763-knowbe4-executive-assistant-remote": "2026-12-15"
  },
  "pending": [],
- "last_slot": "2026-12-14T18",
+ "last_slot": "2026-12-15T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 102,
+   "count": 94,
    "error": ""
   },
   "ReliefWeb": {
@@ -1085,7 +1107,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 634,
+   "count": 632,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1095,7 +1117,7 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 48,
+   "count": 44,
    "error": ""
   },
   "Jobicy": {
@@ -1105,7 +1127,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1155,7 +1177,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 420,
+   "count": 422,
    "error": ""
   }
  }
