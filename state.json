@@ -1104,14 +1104,26 @@
   "https://unjobs.org/vacancies/1797397283181": "2026-12-16",
   "https://unjobs.org/vacancies/1797397282969": "2026-12-16",
   "https://unjobs.org/vacancies/1797397277256": "2026-12-16",
-  "https://unjobs.org/vacancies/1797397278655": "2026-12-16"
+  "https://unjobs.org/vacancies/1797397278655": "2026-12-16",
+  "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-9": "2026-12-16",
+  "https://jobs.ashbyhq.com/constructor/05f8cdf5-2203-4ec0-877e-2668be462716": "2026-12-16",
+  "https://jobs.ashbyhq.com/constructor/71cf6e66-d168-4d12-bdfe-87f12c50cb1d": "2026-12-16",
+  "https://jobs.ashbyhq.com/constructor/c53b20c3-8101-4c24-a436-602f1bcc6aef": "2026-12-16",
+  "https://jobs.ashbyhq.com/constructor/047c4189-1c39-4686-a24c-f506cb9896b7": "2026-12-16",
+  "https://remoteok.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994": "2026-12-16",
+  "https://jobicy.com/jobs/169286-partner-sales-manager-emea": "2026-12-16",
+  "https://jobicy.com/jobs/169284-partner-manager-cloud-and-ai-partners-emea": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397273015": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397414098": "2026-12-16",
+  "https://stillopen.work/job/486196-transperfect-it-applications-engineers-us-remote-talent-network": "2026-12-16",
+  "https://stillopen.work/job/486197-transperfect-software-development-managers-us-remote-talent-network": "2026-12-16"
  },
  "pending": [],
- "last_slot": "2026-12-16T08",
+ "last_slot": "2026-12-16T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 73,
+   "count": 67,
    "error": ""
   },
   "ReliefWeb": {
@@ -1121,7 +1133,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 633,
+   "count": 643,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1131,7 +1143,7 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 44,
+   "count": 48,
    "error": ""
   },
   "Jobicy": {
@@ -1181,7 +1193,7 @@
   },
   "Emploitic (Télétravail)": {
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": ""
   },
   "We Work Remotely (Programming)": {
@@ -1191,7 +1203,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 412,
+   "count": 413,
    "error": ""
   }
  }
