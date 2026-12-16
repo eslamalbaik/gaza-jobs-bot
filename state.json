@@ -1094,87 +1094,24 @@
   "https://jobs.ashbyhq.com/constructor/84071fd7-36fb-4c90-ae0d-a63a436c0057": "2026-12-16",
   "https://unjobs.org/vacancies/1797354131813": "2026-12-16",
   "https://unjobs.org/vacancies/1797358918969": "2026-12-16",
-  "https://unjobs.org/vacancies/1797310895024": "2026-12-16"
+  "https://unjobs.org/vacancies/1797310895024": "2026-12-16",
+  "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea": "2026-12-16",
+  "https://jobicy.com/jobs/162411-senior-engagement-manager-professional-services-sales-emea": "2026-12-16",
+  "https://jobicy.com/jobs/162292-technical-account-manager-emea": "2026-12-16",
+  "https://jobicy.com/jobs/162298-senior-renewal-manager-emea-apj": "2026-12-16",
+  "https://jobicy.com/jobs/155382-principal-gsi-partner-manager-accenture-emea": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397373731": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397283181": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397282969": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397277256": "2026-12-16",
+  "https://unjobs.org/vacancies/1797397278655": "2026-12-16"
  },
- "pending": [
-  {
-   "title": "Senior TypeScript Engineer: Customer Data Integrations",
-   "url": "https://jobs.ashbyhq.com/constructor/84071fd7-36fb-4c90-ae0d-a63a436c0057",
-   "source": "Constructor (Ashby)",
-   "org": "Constructor",
-   "location": "Remote, Remote",
-   "posted": "2026-12-15",
-   "snippet": "SENIOR TYPESCRIPT ENGINEER: CUSTOMER DATA INTEGRATIONS Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. ABO",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": true,
-   "tags": [],
-   "id": "https://jobs.ashbyhq.com/constructor/84071fd7-36fb-4c90-ae0d-a63a436c0057",
-   "where": "remote",
-   "cat": "other",
-   "my_org": false
-  },
-  {
-   "title": "Health Officer (NO-2), FT, #063747, Gaza, Palestine, MENA",
-   "url": "https://unjobs.org/vacancies/1797354131813",
-   "source": "UNjobs (بحث: Gaza)",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Health Officer (NO-2), FT, #063747, Gaza, Palestine, MENA UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we UNICEF - United Nations Children's Fund Updated: ",
-   "hint": "gaza",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797354131813",
-   "where": "gaza",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Technical Lead, Program Design, Agriculture, Remote, Home based",
-   "url": "https://unjobs.org/vacancies/1797358918969",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "Winrock International",
-   "location": "",
-   "posted": "",
-   "snippet": "Senior Technical Lead, Program Design, Agriculture, Remote, Home based Winrock International Updated: 2026-12-15T21:48:01Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797358918969",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "UN Women National Consultant – Senior Advisor – Infrastructure, Energy and Sustainable Development – Gender Responsive Budgeting (GRB) - Home Based, India",
-   "url": "https://unjobs.org/vacancies/1797310895024",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "UN Women - United Nations Entity for Gender Equality and the Empowerment of Women",
-   "location": "",
-   "posted": "",
-   "snippet": "UN Women National Consultant – Senior Advisor – Infrastructure, Energy and Sustainable Development – Gender Responsive Budgeting (GRB) - Home Based, India UN Women - United Nations Entity for Gender Equality and the Empowerment of Women Updated: 2026-12-15T05:03:25Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797310895024",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-15T18",
+ "pending": [],
+ "last_slot": "2026-12-16T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 94,
+   "count": 73,
    "error": ""
   },
   "ReliefWeb": {
@@ -1199,12 +1136,12 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 230,
+   "count": 233,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 40,
+   "count": 43,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1254,7 +1191,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 418,
+   "count": 412,
    "error": ""
   }
  }
