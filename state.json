@@ -1116,14 +1116,72 @@
   "https://unjobs.org/vacancies/1797397273015": "2026-12-16",
   "https://unjobs.org/vacancies/1797397414098": "2026-12-16",
   "https://stillopen.work/job/486196-transperfect-it-applications-engineers-us-remote-talent-network": "2026-12-16",
-  "https://stillopen.work/job/486197-transperfect-software-development-managers-us-remote-talent-network": "2026-12-16"
+  "https://stillopen.work/job/486197-transperfect-software-development-managers-us-remote-talent-network": "2026-12-16",
+  "https://stillopen.work/job/487352-almaviva-de-belgique-back-end-developer-remote-from-eu-deadline-25-12": "2026-12-16",
+  "https://stillopen.work/job/487353-almaviva-de-belgique-front-end-developer-remote-from-eu-deadline-08-01": "2026-12-16",
+  "https://stillopen.work/job/486792-tanium-field-marketing-manager-remote-central-timezone": "2026-12-16"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Back End Developer - remote from EU - Deadline 25/12/26",
+   "url": "https://stillopen.work/job/487352-almaviva-de-belgique-back-end-developer-remote-from-eu-deadline-25-12",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Back End Developer - remote from EU - Deadline 25/12/26 Belgium Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/487352-almaviva-de-belgique-back-end-developer-remote-from-eu-deadline-25-12",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Front End Developer - remote from EU - Deadline 08/01/27",
+   "url": "https://stillopen.work/job/487353-almaviva-de-belgique-front-end-developer-remote-from-eu-deadline-08-01",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Front End Developer - remote from EU - Deadline 08/01/27 Belgium Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/487353-almaviva-de-belgique-front-end-developer-remote-from-eu-deadline-08-01",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Field Marketing Manager - (Remote - Central Timezone)",
+   "url": "https://stillopen.work/job/486792-tanium-field-marketing-manager-remote-central-timezone",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Field Marketing Manager - (Remote - Central Timezone) United States $131k–201k/yr Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/486792-tanium-field-marketing-manager-remote-central-timezone",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-16T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 67,
+   "count": 61,
    "error": ""
   },
   "ReliefWeb": {
@@ -1153,7 +1211,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 43,
+   "count": 42,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
