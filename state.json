@@ -1152,14 +1152,34 @@
   "https://tether.recruitee.com/o/ai-researcher-worldwide": "2026-12-17",
   "https://stillopen.work/job/492691-pencil-lead-product-manager-dashboards-insights-remote-emea": "2026-12-17",
   "https://unjobs.org/vacancies/1797526880346": "2026-12-17",
-  "https://stillopen.work/job/493696-gsb-solutions-sr-backend-data-engineer-remote-in-mexico": "2026-12-17"
+  "https://stillopen.work/job/493696-gsb-solutions-sr-backend-data-engineer-remote-in-mexico": "2026-12-17",
+  "linkedin:4502483325": "2026-12-18"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Full Stack Software Engineer/Developer",
+   "url": "https://za.linkedin.com/jobs/view/senior-full-stack-software-engineer-developer-at-cloud-bridge-4502483325",
+   "source": "LinkedIn",
+   "org": "Cloud Bridge",
+   "location": "Midrand, Gauteng, South Africa",
+   "posted": "2026-12-17",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4502483325",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-17T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 106,
+   "count": 101,
    "error": ""
   },
   "ReliefWeb": {
@@ -1229,7 +1249,7 @@
   },
   "Emploitic (Télétravail)": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   "We Work Remotely (Programming)": {
