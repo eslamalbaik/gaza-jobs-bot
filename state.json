@@ -1148,7 +1148,9 @@
   "https://unjobs.org/vacancies/1797497821014": "2026-12-17",
   "https://unjobs.org/vacancies/1797496714928": "2026-12-17",
   "https://unjobs.org/vacancies/1797496714625": "2026-12-17",
-  "https://unjobs.org/vacancies/1797496715225": "2026-12-17"
+  "https://unjobs.org/vacancies/1797496715225": "2026-12-17",
+  "https://tether.recruitee.com/o/ai-researcher-worldwide": "2026-12-17",
+  "https://stillopen.work/job/492691-pencil-lead-product-manager-dashboards-insights-remote-emea": "2026-12-17"
  },
  "pending": [
   {
@@ -1438,13 +1440,49 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "AI Researcher (100% remote - Worldwide)",
+   "url": "https://tether.recruitee.com/o/ai-researcher-worldwide",
+   "source": "Tether (Recruitee)",
+   "org": "Tether",
+   "location": "Remote job, Remote",
+   "posted": "2026-12-17",
+   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": true,
+   "tags": [],
+   "id": "https://tether.recruitee.com/o/ai-researcher-worldwide",
+   "where": "remote",
+   "cat": "other",
+   "my_org": false
+  },
+  {
+   "title": "Lead Product Manager (Dashboards & Insights) - Remote - EMEA",
+   "url": "https://stillopen.work/job/492691-pencil-lead-product-manager-dashboards-insights-remote-emea",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Lead Product Manager (Dashboards & Insights) - Remote - EMEA EMEA lead",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/492691-pencil-lead-product-manager-dashboards-insights-remote-emea",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-17T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 84,
+   "count": 114,
    "error": ""
   },
   "ReliefWeb": {
@@ -1454,7 +1492,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 654,
+   "count": 655,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
