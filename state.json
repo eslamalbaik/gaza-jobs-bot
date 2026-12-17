@@ -1119,7 +1119,11 @@
   "https://stillopen.work/job/486197-transperfect-software-development-managers-us-remote-talent-network": "2026-12-16",
   "https://stillopen.work/job/487352-almaviva-de-belgique-back-end-developer-remote-from-eu-deadline-25-12": "2026-12-16",
   "https://stillopen.work/job/487353-almaviva-de-belgique-front-end-developer-remote-from-eu-deadline-08-01": "2026-12-16",
-  "https://stillopen.work/job/486792-tanium-field-marketing-manager-remote-central-timezone": "2026-12-16"
+  "https://stillopen.work/job/486792-tanium-field-marketing-manager-remote-central-timezone": "2026-12-16",
+  "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-swi": "2026-12-17",
+  "https://stillopen.work/job/490303-ascend-healthcare-bilingual-psychiatric-physician-assistant-remote": "2026-12-17",
+  "https://stillopen.work/job/489819-grafana-labs-senior-engineering-manager-grafana-ai-canada-remote": "2026-12-17",
+  "https://stillopen.work/job/489820-grafana-labs-senior-engineering-manager-grafana-ai-usa-remote": "2026-12-17"
  },
  "pending": [
   {
@@ -1175,13 +1179,85 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Applied Protocol Cryptographer (100% remote)",
+   "url": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-swi",
+   "source": "Tether (Recruitee)",
+   "org": "Tether",
+   "location": "Remote job, Remote",
+   "posted": "2026-12-16",
+   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": true,
+   "tags": [],
+   "id": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-swi",
+   "where": "remote",
+   "cat": "other",
+   "my_org": false
+  },
+  {
+   "title": "Bilingual Psychiatric Physician Assistant, Remote",
+   "url": "https://stillopen.work/job/490303-ascend-healthcare-bilingual-psychiatric-physician-assistant-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Bilingual Psychiatric Physician Assistant, Remote Location not stated Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/490303-ascend-healthcare-bilingual-psychiatric-physician-assistant-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Senior Engineering Manager, Grafana AI | Canada | Remote",
+   "url": "https://stillopen.work/job/489819-grafana-labs-senior-engineering-manager-grafana-ai-canada-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior Engineering Manager, Grafana AI | Canada | Remote Canada CA$218.9k–262.6k/yr manager",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/489819-grafana-labs-senior-engineering-manager-grafana-ai-canada-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Senior Engineering Manager, Grafana AI | USA | Remote",
+   "url": "https://stillopen.work/job/489820-grafana-labs-senior-engineering-manager-grafana-ai-usa-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior Engineering Manager, Grafana AI | USA | Remote United States $214.9k–257.8k/yr manager",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/489820-grafana-labs-senior-engineering-manager-grafana-ai-usa-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-16T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 61,
+   "count": 75,
    "error": ""
   },
   "ReliefWeb": {
@@ -1191,7 +1267,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 643,
+   "count": 651,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
