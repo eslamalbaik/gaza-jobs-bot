@@ -1208,7 +1208,7 @@
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 104,
+   "count": 115,
    "error": ""
   },
   "ReliefWeb": {
@@ -1238,7 +1238,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 43,
+   "count": 42,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1288,7 +1288,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 385,
+   "count": 386,
    "error": ""
   }
  }
