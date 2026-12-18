@@ -1191,14 +1191,53 @@
   "https://unjobs.org/vacancies/1797450960004": "2026-12-18",
   "https://unjobs.org/vacancies/1797508868499": "2026-12-18",
   "https://stillopen.work/job/496302-grafana-labs-deal-manager-commercialization-pricing-united-states-remo": "2026-12-18",
-  "https://stillopen.work/job/496323-n8n-partner-enablement-manager-remote-emea": "2026-12-18"
+  "https://stillopen.work/job/496323-n8n-partner-enablement-manager-remote-emea": "2026-12-18",
+  "https://unjobs.org/vacancies/1797570067073": "2026-12-18",
+  "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-18"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "HR Operations Consultant, Remote",
+   "url": "https://unjobs.org/vacancies/1797570067073",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "Systemic Justice",
+   "location": "",
+   "posted": "",
+   "snippet": "HR Operations Consultant, Remote Systemic Justice Updated: 2026-12-18T12:46:15Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797570067073",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "People Systems & Payroll Analyst",
+   "url": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (Full-Stack)",
+   "org": "Carrot",
+   "location": "Anywhere in the World",
+   "posted": "Fri, 11 Dec 2026",
+   "snippet": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health ",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/carrot-people-systems-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-18T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 87,
+   "count": 122,
    "error": ""
   },
   "ReliefWeb": {
@@ -1223,7 +1262,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 231,
+   "count": 221,
    "error": ""
   },
   "Working Nomads": {
