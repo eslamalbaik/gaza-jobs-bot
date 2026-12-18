@@ -1201,14 +1201,53 @@
   "https://unjobs.org/vacancies/1797363598238": "2026-12-18",
   "https://unjobs.org/vacancies/1797483748945": "2026-12-18",
   "https://unjobs.org/vacancies/1797484241027": "2026-12-18",
-  "https://unjobs.org/vacancies/1797484662551": "2026-12-18"
+  "https://unjobs.org/vacancies/1797484662551": "2026-12-18",
+  "https://unjobs.org/vacancies/1797623817875": "2026-12-19",
+  "https://unjobs.org/vacancies/1797624697441": "2026-12-19"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Quality Assurance Manager-URM, Remote, Home based",
+   "url": "https://unjobs.org/vacancies/1797623817875",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "U.S. Committee for Refugees and Immigrants (USCRI)",
+   "location": "",
+   "posted": "",
+   "snippet": "Quality Assurance Manager-URM, Remote, Home based U.S. Committee for Refugees and Immigrants (USCRI) Updated: 2026-12-18T21:31:05Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797623817875",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Manager, Financial Reporting and Analysis, Remote in Canada",
+   "url": "https://unjobs.org/vacancies/1797624697441",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "makeway",
+   "location": "",
+   "posted": "",
+   "snippet": "Manager, Financial Reporting and Analysis, Remote in Canada makeway Updated: 2026-12-18T20:36:03Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797624697441",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-18T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 115,
+   "count": 95,
    "error": ""
   },
   "ReliefWeb": {
