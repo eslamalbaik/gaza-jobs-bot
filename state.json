@@ -1203,7 +1203,10 @@
   "https://unjobs.org/vacancies/1797484241027": "2026-12-18",
   "https://unjobs.org/vacancies/1797484662551": "2026-12-18",
   "https://unjobs.org/vacancies/1797623817875": "2026-12-19",
-  "https://unjobs.org/vacancies/1797624697441": "2026-12-19"
+  "https://unjobs.org/vacancies/1797624697441": "2026-12-19",
+  "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116": "2026-12-19",
+  "https://unjobs.org/vacancies/1797358779225": "2026-12-19",
+  "https://stillopen.work/job/498907-place-corporate-it-support-specialist-remote-wfh": "2026-12-19"
  },
  "pending": [
   {
@@ -1241,13 +1244,76 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Senior Software Engineer AI Enablement",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+   "source": "RemoteOK",
+   "org": "NinjaOne",
+   "location": "Remote",
+   "posted": "2026-12-18",
+   "snippet": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By au",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "dev",
+    "design",
+    "customer support",
+    "exec",
+    "senior",
+    "ops",
+    "engineer",
+    "digital nomad"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Energy Project Development Manager, Remote, Home based",
+   "url": "https://unjobs.org/vacancies/1797358779225",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "Antora Energy",
+   "location": "",
+   "posted": "",
+   "snippet": "Energy Project Development Manager, Remote, Home based Antora Energy Updated: 2026-12-18T22:47:12Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797358779225",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "IT Support Specialist (Remote/WFH)",
+   "url": "https://stillopen.work/job/498907-place-corporate-it-support-specialist-remote-wfh",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "IT Support Specialist (Remote/WFH) Philippines Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/498907-place-corporate-it-support-specialist-remote-wfh",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-18T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 95,
+   "count": 84,
    "error": ""
   },
   "ReliefWeb": {
@@ -1257,12 +1323,12 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 658,
+   "count": 660,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
    "ok": true,
-   "count": 100,
+   "count": 99,
    "error": ""
   },
   "Remotive": {
