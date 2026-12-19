@@ -1223,69 +1223,19 @@
   "https://unjobs.org/vacancies/1797656494975": "2026-12-19",
   "https://unjobs.org/vacancies/1797679198323": "2026-12-19",
   "https://unjobs.org/vacancies/1797678241094": "2026-12-19",
-  "https://unjobs.org/vacancies/1797638444363": "2026-12-19"
+  "https://unjobs.org/vacancies/1797638444363": "2026-12-19",
+  "https://jobicy.com/jobs/170007-principal-product-manager-professional-trading-tools-experience": "2026-12-19",
+  "https://stillopen.work/job/500283-rainfocus-enterprise-account-manager-remote": "2026-12-19",
+  "https://stillopen.work/job/500477-cube-care-sales-team-manager-b2b-lebanon-based-remote-work": "2026-12-19",
+  "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-19",
+  "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-19"
  },
- "pending": [
-  {
-   "title": "Manager, Physical Risk and Resilience, Multiple Duty Stations",
-   "url": "https://unjobs.org/vacancies/1797679198323",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "World Business Council for Sustainable Development (WBCSD)",
-   "location": "",
-   "posted": "",
-   "snippet": "Manager, Physical Risk and Resilience, Multiple Duty Stations World Business Council for Sustainable Development (WBCSD) Updated: 2026-12-19T11:20:12Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797679198323",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Indigenous Peoples Outreach Manager, Home Based",
-   "url": "https://unjobs.org/vacancies/1797678241094",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "icvcm",
-   "location": "",
-   "posted": "",
-   "snippet": "Indigenous Peoples Outreach Manager, Home Based icvcm Updated: 2026-12-19T11:06:54Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797678241094",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean, Home Based",
-   "url": "https://unjobs.org/vacancies/1797638444363",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "ODA - Office for Disarmament Affairs",
-   "location": "",
-   "posted": "",
-   "snippet": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean, Home Based ODA - Office for Disarmament Affairs Updated: 2026-12-19T00:00:58Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797638444363",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-19T08",
+ "pending": [],
+ "last_slot": "2026-12-19T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 114,
+   "count": 122,
    "error": ""
   },
   "ReliefWeb": {
@@ -1365,7 +1315,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 383,
+   "count": 372,
    "error": ""
   }
  }
