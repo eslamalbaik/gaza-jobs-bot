@@ -1222,7 +1222,8 @@
   "https://unjobs.org/vacancies/1797656499329": "2026-12-19",
   "https://unjobs.org/vacancies/1797656494975": "2026-12-19",
   "https://unjobs.org/vacancies/1797679198323": "2026-12-19",
-  "https://unjobs.org/vacancies/1797678241094": "2026-12-19"
+  "https://unjobs.org/vacancies/1797678241094": "2026-12-19",
+  "https://unjobs.org/vacancies/1797638444363": "2026-12-19"
  },
  "pending": [
   {
@@ -1260,13 +1261,31 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean, Home Based",
+   "url": "https://unjobs.org/vacancies/1797638444363",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "ODA - Office for Disarmament Affairs",
+   "location": "",
+   "posted": "",
+   "snippet": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean, Home Based ODA - Office for Disarmament Affairs Updated: 2026-12-19T00:00:58Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797638444363",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-19T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 116,
+   "count": 114,
    "error": ""
   },
   "ReliefWeb": {
@@ -1296,7 +1315,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 39,
+   "count": 38,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1346,7 +1365,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 382,
+   "count": 383,
    "error": ""
   }
  }
