@@ -1220,14 +1220,53 @@
   "https://unjobs.org/vacancies/1797656504175": "2026-12-19",
   "https://unjobs.org/vacancies/1797656499789": "2026-12-19",
   "https://unjobs.org/vacancies/1797656499329": "2026-12-19",
-  "https://unjobs.org/vacancies/1797656494975": "2026-12-19"
+  "https://unjobs.org/vacancies/1797656494975": "2026-12-19",
+  "https://unjobs.org/vacancies/1797679198323": "2026-12-19",
+  "https://unjobs.org/vacancies/1797678241094": "2026-12-19"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Manager, Physical Risk and Resilience, Multiple Duty Stations",
+   "url": "https://unjobs.org/vacancies/1797679198323",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "World Business Council for Sustainable Development (WBCSD)",
+   "location": "",
+   "posted": "",
+   "snippet": "Manager, Physical Risk and Resilience, Multiple Duty Stations World Business Council for Sustainable Development (WBCSD) Updated: 2026-12-19T11:20:12Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797679198323",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Indigenous Peoples Outreach Manager, Home Based",
+   "url": "https://unjobs.org/vacancies/1797678241094",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "icvcm",
+   "location": "",
+   "posted": "",
+   "snippet": "Indigenous Peoples Outreach Manager, Home Based icvcm Updated: 2026-12-19T11:06:54Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1797678241094",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-19T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 125,
+   "count": 116,
    "error": ""
   },
   "ReliefWeb": {
@@ -1257,7 +1296,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 42,
+   "count": 39,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1307,7 +1346,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 378,
+   "count": 382,
    "error": ""
   }
  }
