@@ -1228,14 +1228,16 @@
   "https://stillopen.work/job/500283-rainfocus-enterprise-account-manager-remote": "2026-12-19",
   "https://stillopen.work/job/500477-cube-care-sales-team-manager-b2b-lebanon-based-remote-work": "2026-12-19",
   "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-19",
-  "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-19"
+  "https://weworkremotely.com/remote-jobs/bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-19",
+  "https://remoteok.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254": "2026-12-20",
+  "https://stillopen.work/job/500564-gdit-cohort-deployment-lead-electronic-health-records-remote": "2026-12-20"
  },
  "pending": [],
- "last_slot": "2026-12-19T18",
+ "last_slot": "2026-12-20T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 115,
+   "count": 82,
    "error": ""
   },
   "ReliefWeb": {
@@ -1260,7 +1262,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 226,
+   "count": 215,
    "error": ""
   },
   "Working Nomads": {
@@ -1315,7 +1317,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 372,
+   "count": 366,
    "error": ""
   }
  }
