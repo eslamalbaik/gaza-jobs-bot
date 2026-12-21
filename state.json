@@ -1257,33 +1257,19 @@
   "https://stillopen.work/job/500742-crowdstrike-sr-manager-incident-response-remote": "2026-12-20",
   "https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-20",
   "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-20",
-  "https://unjobs.org/vacancies/1797795682205": "2026-12-20"
+  "https://unjobs.org/vacancies/1797795682205": "2026-12-20",
+  "https://jobicy.com/jobs/163453-developer-support-engineer-2": "2026-12-21",
+  "https://unjobs.org/vacancies/1797840044894": "2026-12-21",
+  "https://stillopen.work/job/500946-d2b-au-business-development-and-client-engagement-manager-remote": "2026-12-21",
+  "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-21",
+  "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-21"
  },
- "pending": [
-  {
-   "title": "Head of Finance and Accounts",
-   "url": "https://unjobs.org/vacancies/1797795682205",
-   "source": "UNjobs (Remote / Home-based)",
-   "org": "MSI Reproductive Choices",
-   "location": "",
-   "posted": "",
-   "snippet": "Head of Finance and Accounts MSI Reproductive Choices Updated: 2026-12-20T19:41:37Z",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://unjobs.org/vacancies/1797795682205",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-20T18",
+ "pending": [],
+ "last_slot": "2026-12-21T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 122,
+   "count": 99,
    "error": ""
   },
   "ReliefWeb": {
@@ -1308,7 +1294,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 216,
+   "count": 214,
    "error": ""
   },
   "Working Nomads": {
@@ -1363,7 +1349,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 352,
+   "count": 345,
    "error": ""
   }
  }
