@@ -1280,14 +1280,53 @@
   "https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631": "2026-12-21",
   "https://unjobs.org/vacancies/1797829338679": "2026-12-21",
   "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-21",
-  "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-21"
+  "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-21",
+  "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5": "2026-12-22",
+  "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote": "2026-12-22"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Expansion Strategy Manager (100% REMOTE)",
+   "url": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5",
+   "source": "Tether (Recruitee)",
+   "org": "Tether",
+   "location": "Remote job, Remote",
+   "posted": "2026-12-21",
+   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": true,
+   "tags": [],
+   "id": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Expansion Strategy Manager (100% REMOTE)",
+   "url": "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Expansion Strategy Manager (100% REMOTE) United Arab Emirates Georgia Italy +2 more Level not stated 5 postings",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-21T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 113,
+   "count": 144,
    "error": ""
   },
   "ReliefWeb": {
@@ -1297,7 +1336,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 659,
+   "count": 664,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1317,7 +1356,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1367,7 +1406,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 342,
+   "count": 344,
    "error": ""
   }
  }
