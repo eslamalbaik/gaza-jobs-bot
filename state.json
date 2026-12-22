@@ -1306,33 +1306,16 @@
   "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-22",
   "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22",
   "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-22",
-  "https://tether.recruitee.com/o/expansion-manager-indonesia-3": "2026-12-22"
+  "https://tether.recruitee.com/o/expansion-manager-indonesia-3": "2026-12-22",
+  "linkedin:4504467876": "2026-12-22",
+  "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364": "2026-12-22"
  },
- "pending": [
-  {
-   "title": "Expansion Manager Indonesia",
-   "url": "https://tether.recruitee.com/o/expansion-manager-indonesia-3",
-   "source": "Tether (Recruitee)",
-   "org": "Tether",
-   "location": "Remote job, Remote",
-   "posted": "2026-12-16",
-   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": true,
-   "tags": [],
-   "id": "https://tether.recruitee.com/o/expansion-manager-indonesia-3",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-22T08",
+ "pending": [],
+ "last_slot": "2026-12-22T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 146,
+   "count": 135,
    "error": ""
   },
   "ReliefWeb": {
@@ -1412,7 +1395,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 335,
+   "count": 334,
    "error": ""
   }
  }
