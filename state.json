@@ -1308,14 +1308,72 @@
   "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-22",
   "https://tether.recruitee.com/o/expansion-manager-indonesia-3": "2026-12-22",
   "linkedin:4504467876": "2026-12-22",
-  "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364": "2026-12-22"
+  "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364": "2026-12-22",
+  "linkedin:4496713346": "2026-12-22",
+  "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote": "2026-12-22",
+  "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Full Stack Developer (m/f) (.NET, React, Angular, AI & Cloud)",
+   "url": "https://za.linkedin.com/jobs/view/senior-full-stack-developer-m-f-net-react-angular-ai-cloud-at-rib-software-4496713346",
+   "source": "LinkedIn",
+   "org": "RIB Software",
+   "location": "Cape Town, Western Cape, South Africa",
+   "posted": "2026-12-22",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4496713346",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Talent Recruitment Manager (Remote)",
+   "url": "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Talent Recruitment Manager (Remote) United States Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Front-End Developer",
+   "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "We Work Remotely (Programming)",
+   "org": "Cambridge Information Group Inc",
+   "location": "Anywhere in the World",
+   "posted": "Wed, 28 Oct 2026",
+   "snippet": "Headquarters: New York, NY URL: https://edconic.com/ Job Title: Front-End Developer Location: Fully Remote (US) Department: Global Enrollment Marketing and Sales Reports to: Director of Web Development Classification: Regular, Full-time FLSA Status: Exempt Prepared by: Global Head of Creative Prepar",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-22T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 135,
+   "count": 122,
    "error": ""
   },
   "ReliefWeb": {
@@ -1325,12 +1383,12 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 663,
+   "count": 661,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
    "ok": true,
-   "count": 99,
+   "count": 100,
    "error": ""
   },
   "Remotive": {
@@ -1395,7 +1453,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 334,
+   "count": 329,
    "error": ""
   }
  }
