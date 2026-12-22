@@ -1284,91 +1284,35 @@
   "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5": "2026-12-22",
   "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote": "2026-12-22",
   "https://remoteok.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346": "2026-12-22",
-  "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343": "2026-12-22"
+  "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343": "2026-12-22",
+  "https://jobicy.com/jobs/163681-sales-manager-mid-market-emea-2": "2026-12-22",
+  "https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915702008": "2026-12-22",
+  "https://unjobs.org/vacancies/1797829256574": "2026-12-22",
+  "https://unjobs.org/vacancies/1797829305047": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915720919": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915690763": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915686711": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915675726": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915674564": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915674499": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915674249": "2026-12-22",
+  "https://unjobs.org/vacancies/1797915668729": "2026-12-22",
+  "https://unjobs.org/vacancies/1797829235132": "2026-12-22",
+  "https://unjobs.org/vacancies/1797788150207": "2026-12-22",
+  "https://unjobs.org/vacancies/1797868867973": "2026-12-22",
+  "https://unjobs.org/vacancies/1797868868437": "2026-12-22",
+  "https://stillopen.work/job/503854-alpaca-health-customer-success-manager-bcba-preferred-remote": "2026-12-22",
+  "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-22",
+  "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22",
+  "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-22"
  },
- "pending": [
-  {
-   "title": "Expansion Strategy Manager (100% REMOTE)",
-   "url": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5",
-   "source": "Tether (Recruitee)",
-   "org": "Tether",
-   "location": "Remote job, Remote",
-   "posted": "2026-12-21",
-   "snippet": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens acros",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": true,
-   "tags": [],
-   "id": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Expansion Strategy Manager (100% REMOTE)",
-   "url": "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Expansion Strategy Manager (100% REMOTE) United Arab Emirates Georgia Italy +2 more Level not stated 5 postings",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/503141-tether-operations-limited-expansion-strategy-manager-100-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Manager/Senior Manager, Forward Deployed Engineering",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
-   "source": "RemoteOK",
-   "org": "Databricks",
-   "location": "Asia",
-   "posted": "2026-12-21",
-   "snippet": "CSQ427R331 About the Team Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solu",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [
-    "programming"
-   ],
-   "id": "https://remoteok.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Manager, Software Engineering",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-   "source": "RemoteOK",
-   "org": "Freenome",
-   "location": "Worldwide",
-   "posted": "2026-12-21",
-   "snippet": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science tea",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [
-    "programming"
-   ],
-   "id": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-21T18",
+ "pending": [],
+ "last_slot": "2026-12-22T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 137,
+   "count": 138,
    "error": ""
   },
   "ReliefWeb": {
@@ -1393,7 +1337,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 214,
+   "count": 220,
    "error": ""
   },
   "Working Nomads": {
@@ -1448,7 +1392,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 344,
+   "count": 336,
    "error": ""
   }
  }
