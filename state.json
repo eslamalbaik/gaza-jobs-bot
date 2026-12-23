@@ -1312,87 +1312,28 @@
   "linkedin:4496713346": "2026-12-22",
   "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote": "2026-12-22",
   "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22",
-  "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based": "2026-12-23"
+  "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002089036": "2026-12-23",
+  "https://unjobs.org/vacancies/1797915820127": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002064328": "2026-12-23",
+  "https://unjobs.org/vacancies/1797962451924": "2026-12-23",
+  "https://unjobs.org/vacancies/1797915771557": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002037653": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002059551": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002134877": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002084907": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002084352": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002072807": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002064796": "2026-12-23",
+  "https://unjobs.org/vacancies/1798002064139": "2026-12-23",
+  "https://unjobs.org/vacancies/1797984055149": "2026-12-23"
  },
- "pending": [
-  {
-   "title": "Senior Full Stack Developer (m/f) (.NET, React, Angular, AI & Cloud)",
-   "url": "https://za.linkedin.com/jobs/view/senior-full-stack-developer-m-f-net-react-angular-ai-cloud-at-rib-software-4496713346",
-   "source": "LinkedIn",
-   "org": "RIB Software",
-   "location": "Cape Town, Western Cape, South Africa",
-   "posted": "2026-12-22",
-   "snippet": "",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "linkedin:4496713346",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Talent Recruitment Manager (Remote)",
-   "url": "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Talent Recruitment Manager (Remote) United States Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Front-End Developer",
-   "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (Programming)",
-   "org": "Cambridge Information Group Inc",
-   "location": "Anywhere in the World",
-   "posted": "Wed, 28 Oct 2026",
-   "snippet": "Headquarters: New York, NY URL: https://edconic.com/ Job Title: Front-End Developer Location: Fully Remote (US) Department: Global Enrollment Marketing and Sales Reports to: Director of Web Development Classification: Regular, Full-time FLSA Status: Exempt Prepared by: Global Head of Creative Prepar",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  },
-  {
-   "title": "Enterprise Platform Developer | PSA platforms - Remote (US based)",
-   "url": "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based",
-   "source": "StillOpen",
-   "org": "",
-   "location": "",
-   "posted": "",
-   "snippet": "Enterprise Platform Developer | PSA platforms - Remote (US based) Chicago Level not stated",
-   "hint": "remote",
-   "remote": false,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-22T18",
+ "pending": [],
+ "last_slot": "2026-12-23T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 108,
+   "count": 146,
    "error": ""
   },
   "ReliefWeb": {
@@ -1412,17 +1353,17 @@
   },
   "Remotive": {
    "ok": true,
-   "count": 52,
+   "count": 48,
    "error": ""
   },
   "Jobicy": {
    "ok": true,
-   "count": 220,
+   "count": 217,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 39,
+   "count": 37,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1472,7 +1413,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 329,
+   "count": 318,
    "error": ""
   }
  }
