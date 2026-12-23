@@ -1329,69 +1329,17 @@
   "https://unjobs.org/vacancies/1797984055149": "2026-12-23",
   "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba": "2026-12-23",
   "https://jobicy.com/jobs/170809-senior-manager-professional-services-emea-2": "2026-12-23",
-  "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2": "2026-12-23"
+  "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2": "2026-12-23",
+  "https://unjobs.org/vacancies/1798045255928": "2026-12-23",
+  "https://unjobs.org/vacancies/1798036320155": "2026-12-23",
+  "https://unjobs.org/vacancies/1798036185914": "2026-12-23"
  },
- "pending": [
-  {
-   "title": "Senior Product Manager: Agent Tools",
-   "url": "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba",
-   "source": "Constructor (Ashby)",
-   "org": "Constructor",
-   "location": "Remote, Remote",
-   "posted": "2026-12-23",
-   "snippet": "SENIOR PRODUCT MANAGER, AGENT TOOLS ABOUT YOU You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make mistakes. You can make simple controls fo",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": true,
-   "tags": [],
-   "id": "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Manager, Professional Services - EMEA",
-   "url": "https://jobicy.com/jobs/170809-senior-manager-professional-services-emea-2",
-   "source": "Jobicy",
-   "org": "Chainguard",
-   "location": "UK",
-   "posted": "2026-12-23",
-   "snippet": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/170809-senior-manager-professional-services-emea-2",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Senior Manager, Customer Success Management - EMEA/APJ",
-   "url": "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2",
-   "source": "Jobicy",
-   "org": "Chainguard",
-   "location": "UK",
-   "posted": "2026-12-23",
-   "snippet": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-23T08",
+ "pending": [],
+ "last_slot": "2026-12-23T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 120,
+   "count": 154,
    "error": ""
   },
   "ReliefWeb": {
@@ -1401,7 +1349,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 662,
+   "count": 660,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
