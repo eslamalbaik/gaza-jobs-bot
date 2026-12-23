@@ -1332,14 +1332,34 @@
   "https://jobicy.com/jobs/170805-senior-manager-customer-success-management-emea-apj-2": "2026-12-23",
   "https://unjobs.org/vacancies/1798045255928": "2026-12-23",
   "https://unjobs.org/vacancies/1798036320155": "2026-12-23",
-  "https://unjobs.org/vacancies/1798036185914": "2026-12-23"
+  "https://unjobs.org/vacancies/1798036185914": "2026-12-23",
+  "https://stillopen.work/job/509012-smartsheet-senior-product-manager-i-finance-procurement-systems-remote": "2026-12-23"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)",
+   "url": "https://stillopen.work/job/509012-smartsheet-senior-product-manager-i-finance-procurement-systems-remote",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Senior Product Manager I – Finance & Procurement Systems (Remote Eligible) United States $135k–176.2k/yr senior",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/509012-smartsheet-senior-product-manager-i-finance-procurement-systems-remote",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-23T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 154,
+   "count": 145,
    "error": ""
   },
   "ReliefWeb": {
@@ -1349,7 +1369,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 660,
+   "count": 647,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1364,7 +1384,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 217,
+   "count": 218,
    "error": ""
   },
   "Working Nomads": {
@@ -1419,7 +1439,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 319,
+   "count": 318,
    "error": ""
   }
  }
