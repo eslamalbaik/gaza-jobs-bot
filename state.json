@@ -1311,7 +1311,8 @@
   "https://remoteok.com/remote-jobs/remote-loan-coordinator-pavago-1139364": "2026-12-22",
   "linkedin:4496713346": "2026-12-22",
   "https://stillopen.work/job/505642-axiom-talent-recruitment-manager-remote": "2026-12-22",
-  "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22"
+  "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-22",
+  "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based": "2026-12-23"
  },
  "pending": [
   {
@@ -1367,13 +1368,31 @@
    "where": "remote",
    "cat": "it",
    "my_org": false
+  },
+  {
+   "title": "Enterprise Platform Developer | PSA platforms - Remote (US based)",
+   "url": "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Enterprise Platform Developer | PSA platforms - Remote (US based) Chicago Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/506242-trace3-enterprise-platform-developer-psa-platforms-remote-us-based",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-22T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 141,
+   "count": 108,
    "error": ""
   },
   "ReliefWeb": {
