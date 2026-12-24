@@ -1341,7 +1341,10 @@
   "https://unjobs.org/vacancies/1798063186598": "2026-12-24",
   "https://unjobs.org/vacancies/1798063186328": "2026-12-24",
   "https://unjobs.org/vacancies/1798063186048": "2026-12-24",
-  "https://unjobs.org/vacancies/1798063184856": "2026-12-24"
+  "https://unjobs.org/vacancies/1798063184856": "2026-12-24",
+  "https://remoteok.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447": "2026-12-24",
+  "https://stillopen.work/job/510012-volga-partners-specialist-physicians-clinical-ai-evaluation-global-rem": "2026-12-24",
+  "https://stillopen.work/job/510011-volga-partners-specialist-physicians-clinical-ai-evaluation-global-lat": "2026-12-24"
  },
  "pending": [
   {
@@ -1505,13 +1508,69 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Senior Staff Software Engineer (R14418)",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+   "source": "RemoteOK",
+   "org": "Oportun",
+   "location": "Asia",
+   "posted": "2026-12-23",
+   "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Opo",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "programming"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
+  },
+  {
+   "title": "Specialist Physicians - Clinical AI Evaluation | Global Remote",
+   "url": "https://stillopen.work/job/510012-volga-partners-specialist-physicians-clinical-ai-evaluation-global-rem",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Specialist Physicians - Clinical AI Evaluation | Global Remote India Philippines Pakistan $25–35/hr Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/510012-volga-partners-specialist-physicians-clinical-ai-evaluation-global-rem",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Specialist Physicians - Clinical AI Evaluation | Global LATAM Remote",
+   "url": "https://stillopen.work/job/510011-volga-partners-specialist-physicians-clinical-ai-evaluation-global-lat",
+   "source": "StillOpen",
+   "org": "",
+   "location": "",
+   "posted": "",
+   "snippet": "Specialist Physicians - Clinical AI Evaluation | Global LATAM Remote Argentina Brazil Colombia +2 more $40–45/hr Level not stated",
+   "hint": "remote",
+   "remote": false,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://stillopen.work/job/510011-volga-partners-specialist-physicians-clinical-ai-evaluation-global-lat",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-23T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 136,
+   "count": 159,
    "error": ""
   },
   "ReliefWeb": {
@@ -1571,7 +1630,7 @@
   },
   "StillOpen": {
    "ok": true,
-   "count": 50,
+   "count": 48,
    "error": ""
   },
   "Twine": {
