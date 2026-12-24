@@ -1365,7 +1365,8 @@
   "https://stillopen.work/job/510575-infuse-project-manager-contract-remote": "2026-12-24",
   "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-24",
   "linkedin:4506165835": "2026-12-24",
-  "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479": "2026-12-24"
+  "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479": "2026-12-24",
+  "https://jobicy.com/jobs/171280-manager-support-engineering-emea": "2026-12-25"
  },
  "pending": [
   {
@@ -1405,13 +1406,31 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Manager, Support Engineering (EMEA)",
+   "url": "https://jobicy.com/jobs/171280-manager-support-engineering-emea",
+   "source": "Jobicy",
+   "org": "GitLab",
+   "location": "UK",
+   "posted": "2026-12-24",
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://jobicy.com/jobs/171280-manager-support-engineering-emea",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-24T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 145,
+   "count": 146,
    "error": ""
   },
   "ReliefWeb": {
