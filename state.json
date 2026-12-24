@@ -1363,14 +1363,55 @@
   "https://unjobs.org/vacancies/1798128230700": "2026-12-24",
   "https://unjobs.org/vacancies/1798108752861": "2026-12-24",
   "https://stillopen.work/job/510575-infuse-project-manager-contract-remote": "2026-12-24",
-  "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-24"
+  "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-24",
+  "linkedin:4506165835": "2026-12-24",
+  "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479": "2026-12-24"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Officer People Relations",
+   "url": "https://za.linkedin.com/jobs/view/officer-people-relations-at-eskom-holdings-soc-ltd-4506165835",
+   "source": "LinkedIn",
+   "org": "Eskom Holdings SOC Ltd",
+   "location": "Johannesburg, Gauteng, South Africa",
+   "posted": "2026-12-24",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4506165835",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  },
+  {
+   "title": "Associate Technical Program Manager",
+   "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+   "source": "RemoteOK",
+   "org": "BrowserStack",
+   "location": "Asia",
+   "posted": "2026-12-23",
+   "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "exec"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-24T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 143,
+   "count": 145,
    "error": ""
   },
   "ReliefWeb": {
@@ -1450,7 +1491,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 303,
+   "count": 304,
    "error": ""
   }
  }
