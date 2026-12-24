@@ -1358,51 +1358,19 @@
   "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-24",
   "https://weworkremotely.com/remote-jobs/sps-commerce-consultant-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-24",
   "https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530": "2026-12-24",
-  "https://jobicy.com/jobs/171131-sr-account-manager-emea-3": "2026-12-24"
+  "https://jobicy.com/jobs/171131-sr-account-manager-emea-3": "2026-12-24",
+  "https://remoteok.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461": "2026-12-24",
+  "https://unjobs.org/vacancies/1798128230700": "2026-12-24",
+  "https://unjobs.org/vacancies/1798108752861": "2026-12-24",
+  "https://stillopen.work/job/510575-infuse-project-manager-contract-remote": "2026-12-24",
+  "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-24"
  },
- "pending": [
-  {
-   "title": "Project Manager - Data Science Integrations ",
-   "url": "https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530",
-   "source": "Constructor (Ashby)",
-   "org": "Constructor",
-   "location": "Remote, Remote",
-   "posted": "2026-12-24",
-   "snippet": "Project Manager - Data Science Integrations - Remote About You We are looking for a Project Manager to help coordinate and scale our Data Science Integrations organization — a critical part of how Constructor continuously improves customer outcomes through experimentation, optimization, and machine ",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": true,
-   "tags": [],
-   "id": "https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Sr Account Manager, EMEA",
-   "url": "https://jobicy.com/jobs/171131-sr-account-manager-emea-3",
-   "source": "Jobicy",
-   "org": "Customer.io",
-   "location": "Ireland,  UK",
-   "posted": "2026-12-24",
-   "snippet": "About Customer.io Over 8,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more rel",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/171131-sr-account-manager-emea-3",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-24T08",
+ "pending": [],
+ "last_slot": "2026-12-24T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 168,
+   "count": 143,
    "error": ""
   },
   "ReliefWeb": {
@@ -1482,7 +1450,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 313,
+   "count": 303,
    "error": ""
   }
  }
