@@ -1366,71 +1366,17 @@
   "https://weworkremotely.com/remote-jobs/bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-24",
   "linkedin:4506165835": "2026-12-24",
   "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479": "2026-12-24",
-  "https://jobicy.com/jobs/171280-manager-support-engineering-emea": "2026-12-25"
+  "https://jobicy.com/jobs/171280-manager-support-engineering-emea": "2026-12-25",
+  "https://unjobs.org/vacancies/1798175249497": "2026-12-25",
+  "https://unjobs.org/vacancies/1798175249174": "2026-12-25",
+  "https://weworkremotely.com/remote-jobs/okx-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-25"
  },
- "pending": [
-  {
-   "title": "Officer People Relations",
-   "url": "https://za.linkedin.com/jobs/view/officer-people-relations-at-eskom-holdings-soc-ltd-4506165835",
-   "source": "LinkedIn",
-   "org": "Eskom Holdings SOC Ltd",
-   "location": "Johannesburg, Gauteng, South Africa",
-   "posted": "2026-12-24",
-   "snippet": "",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "linkedin:4506165835",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Associate Technical Program Manager",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
-   "source": "RemoteOK",
-   "org": "BrowserStack",
-   "location": "Asia",
-   "posted": "2026-12-23",
-   "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [
-    "exec"
-   ],
-   "id": "https://remoteok.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Manager, Support Engineering (EMEA)",
-   "url": "https://jobicy.com/jobs/171280-manager-support-engineering-emea",
-   "source": "Jobicy",
-   "org": "GitLab",
-   "location": "UK",
-   "posted": "2026-12-24",
-   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/171280-manager-support-engineering-emea",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-24T18",
+ "pending": [],
+ "last_slot": "2026-12-25T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 146,
+   "count": 134,
    "error": ""
   },
   "ReliefWeb": {
@@ -1455,7 +1401,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 218,
+   "count": 217,
    "error": ""
   },
   "Working Nomads": {
@@ -1510,7 +1456,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 304,
+   "count": 296,
    "error": ""
   }
  }
