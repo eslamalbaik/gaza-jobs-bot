@@ -1380,7 +1380,8 @@
   "https://unjobs.org/vacancies/1798193082421": "2026-12-25",
   "https://unjobs.org/vacancies/1798142464212": "2026-12-25",
   "https://unjobs.org/vacancies/1798174852690": "2026-12-25",
-  "https://unjobs.org/vacancies/1798174852965": "2026-12-25"
+  "https://unjobs.org/vacancies/1798174852965": "2026-12-25",
+  "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2": "2026-12-25"
  },
  "pending": [
   {
@@ -1580,13 +1581,31 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Senior Technical Account Manager - Strategic Services (EMEA)",
+   "url": "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2",
+   "source": "Jobicy",
+   "org": "ClickUp",
+   "location": "Ireland",
+   "posted": "2026-12-25",
+   "snippet": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-25T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 114,
+   "count": 124,
    "error": ""
   },
   "ReliefWeb": {
