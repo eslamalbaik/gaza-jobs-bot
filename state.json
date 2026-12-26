@@ -1399,7 +1399,8 @@
   "https://unjobs.org/vacancies/1798276874067": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-26",
-  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-26"
+  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-26",
+  "linkedin:4496736951": "2026-12-26"
  },
  "pending": [
   {
@@ -1563,13 +1564,31 @@
    "where": "remote",
    "cat": "it",
    "my_org": false
+  },
+  {
+   "title": "Chief Of Party - Global Fund Project",
+   "url": "https://cf.linkedin.com/jobs/view/chief-of-party-global-fund-project-at-world-vision-4496736951",
+   "source": "LinkedIn",
+   "org": "World Vision",
+   "location": "Bangui, Bangui, Central African Republic",
+   "posted": "2026-12-25",
+   "snippet": "",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "linkedin:4496736951",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": true
   }
  ],
  "last_slot": "2026-12-26T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 117,
+   "count": 114,
    "error": ""
   },
   "ReliefWeb": {
@@ -1579,7 +1598,7 @@
   },
   "⭐ الشركات المستهدفة": {
    "ok": true,
-   "count": 648,
+   "count": 647,
    "error": "لم أجد لوحة توظيف لـ: 20four7VA, SquadIO"
   },
   "RemoteOK": {
@@ -1649,7 +1668,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 288,
+   "count": 287,
    "error": ""
   }
  }
