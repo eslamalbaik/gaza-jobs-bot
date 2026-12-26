@@ -1402,14 +1402,34 @@
   "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": "2026-12-26",
   "linkedin:4496736951": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-26",
-  "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-26"
+  "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-26",
+  "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Site Selection Manager, EMEA",
+   "url": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
+   "source": "Jobicy",
+   "org": "Nebius",
+   "location": "Europe",
+   "posted": "2026-12-26",
+   "snippet": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-26T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 66,
+   "count": 115,
    "error": ""
   },
   "ReliefWeb": {
