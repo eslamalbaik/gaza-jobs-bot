@@ -1383,14 +1383,72 @@
   "https://unjobs.org/vacancies/1798174852965": "2026-12-25",
   "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2": "2026-12-25",
   "https://jobicy.com/jobs/171585-regional-operational-excellence-manager-emea": "2026-12-25",
-  "https://jobicy.com/jobs/171527-staff-software-engineer-25": "2026-12-25"
+  "https://jobicy.com/jobs/171527-staff-software-engineer-25": "2026-12-25",
+  "https://unjobs.org/vacancies/1798207268014": "2026-12-26",
+  "https://unjobs.org/vacancies/1798207268517": "2026-12-26",
+  "https://unjobs.org/vacancies/1798224475199": "2026-12-26"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Project Management Support Senior Assistant, Home Based",
+   "url": "https://unjobs.org/vacancies/1798207268014",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "UNOPS - United Nations Office for Project Services",
+   "location": "",
+   "posted": "",
+   "snippet": "Project Management Support Senior Assistant, Home Based UNOPS - United Nations Office for Project Services Updated: 2026-12-25T23:25:25Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1798207268014",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": true
+  },
+  {
+   "title": "Project Manager, Home Based",
+   "url": "https://unjobs.org/vacancies/1798207268517",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "UNOPS - United Nations Office for Project Services",
+   "location": "",
+   "posted": "",
+   "snippet": "Project Manager, Home Based UNOPS - United Nations Office for Project Services Updated: 2026-12-25T23:25:22Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1798207268517",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": true
+  },
+  {
+   "title": "Partnerships Officer (Africa), Remote",
+   "url": "https://unjobs.org/vacancies/1798224475199",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "Prevail Fund",
+   "location": "",
+   "posted": "",
+   "snippet": "Partnerships Officer (Africa), Remote Prevail Fund Updated: 2026-12-25T23:24:57Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1798224475199",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-25T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 109,
+   "count": 126,
    "error": ""
   },
   "ReliefWeb": {
@@ -1470,7 +1528,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 289,
+   "count": 290,
    "error": ""
   }
  }
