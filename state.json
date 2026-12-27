@@ -1412,7 +1412,7 @@
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 122,
+   "count": 108,
    "error": ""
   },
   "ReliefWeb": {
@@ -1492,7 +1492,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 274,
+   "count": 273,
    "error": ""
   }
  }
