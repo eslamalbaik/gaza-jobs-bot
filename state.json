@@ -1405,14 +1405,15 @@
   "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-26",
   "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27",
   "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530": "2026-12-27",
-  "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2": "2026-12-27"
+  "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2": "2026-12-27",
+  "https://jobicy.com/jobs/172142-emea-marketing-manager-2": "2026-12-27"
  },
  "pending": [],
- "last_slot": "2026-12-27T08",
+ "last_slot": "2026-12-27T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 108,
+   "count": 132,
    "error": ""
   },
   "ReliefWeb": {
@@ -1437,12 +1438,12 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 213,
+   "count": 212,
    "error": ""
   },
   "Working Nomads": {
    "ok": true,
-   "count": 35,
+   "count": 34,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1492,7 +1493,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 273,
+   "count": 269,
    "error": ""
   }
  }
