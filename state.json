@@ -1403,7 +1403,8 @@
   "linkedin:4496736951": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-26",
-  "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27"
+  "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27",
+  "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530": "2026-12-27"
  },
  "pending": [
   {
@@ -1423,13 +1424,55 @@
    "where": "remote",
    "cat": "ngo",
    "my_org": false
+  },
+  {
+   "title": "Full Stack Software Engineer",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "source": "RemoteOK",
+   "org": "SkyCell AG",
+   "location": "Remote",
+   "posted": "2026-12-26",
+   "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [
+    "full stack",
+    "dev",
+    "design",
+    "react",
+    "front end",
+    "infosec",
+    "docker",
+    "technical",
+    "customer support",
+    "testing",
+    "marketing",
+    "quality assurance",
+    "finance",
+    "java",
+    "postgres",
+    "typescript",
+    "api",
+    "ops",
+    "sys admin",
+    "medical",
+    "engineer",
+    "backend",
+    "digital nomad"
+   ],
+   "id": "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "where": "remote",
+   "cat": "it",
+   "my_org": false
   }
  ],
  "last_slot": "2026-12-26T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 115,
+   "count": 106,
    "error": ""
   },
   "ReliefWeb": {
@@ -1454,7 +1497,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 215,
+   "count": 213,
    "error": ""
   },
   "Working Nomads": {
