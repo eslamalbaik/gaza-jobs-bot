@@ -1404,75 +1404,15 @@
   "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs": "2026-12-26",
   "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs": "2026-12-26",
   "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27",
-  "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530": "2026-12-27"
+  "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530": "2026-12-27",
+  "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2": "2026-12-27"
  },
- "pending": [
-  {
-   "title": "Site Selection Manager, EMEA",
-   "url": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
-   "source": "Jobicy",
-   "org": "Nebius",
-   "location": "Europe",
-   "posted": "2026-12-26",
-   "snippet": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [],
-   "id": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
-   "where": "remote",
-   "cat": "ngo",
-   "my_org": false
-  },
-  {
-   "title": "Full Stack Software Engineer",
-   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-   "source": "RemoteOK",
-   "org": "SkyCell AG",
-   "location": "Remote",
-   "posted": "2026-12-26",
-   "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD",
-   "hint": "remote",
-   "remote": true,
-   "trusted_gaza": false,
-   "target": false,
-   "tags": [
-    "full stack",
-    "dev",
-    "design",
-    "react",
-    "front end",
-    "infosec",
-    "docker",
-    "technical",
-    "customer support",
-    "testing",
-    "marketing",
-    "quality assurance",
-    "finance",
-    "java",
-    "postgres",
-    "typescript",
-    "api",
-    "ops",
-    "sys admin",
-    "medical",
-    "engineer",
-    "backend",
-    "digital nomad"
-   ],
-   "id": "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-   "where": "remote",
-   "cat": "it",
-   "my_org": false
-  }
- ],
- "last_slot": "2026-12-26T18",
+ "pending": [],
+ "last_slot": "2026-12-27T08",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 106,
+   "count": 122,
    "error": ""
   },
   "ReliefWeb": {
@@ -1502,7 +1442,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 36,
+   "count": 35,
    "error": ""
   },
   "Google Jobs: Indeed/Glassdoor/Devex/Idealist… (JSearch)": {
@@ -1542,7 +1482,7 @@
   },
   "Emploitic (Télétravail)": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   "We Work Remotely (Programming)": {
@@ -1552,7 +1492,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 285,
+   "count": 274,
    "error": ""
   }
  }
