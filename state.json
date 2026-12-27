@@ -1406,14 +1406,34 @@
   "https://jobicy.com/jobs/171963-site-selection-manager-emea": "2026-12-27",
   "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530": "2026-12-27",
   "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2": "2026-12-27",
-  "https://jobicy.com/jobs/172142-emea-marketing-manager-2": "2026-12-27"
+  "https://jobicy.com/jobs/172142-emea-marketing-manager-2": "2026-12-27",
+  "https://unjobs.org/vacancies/1798408715302": "2026-12-28"
  },
- "pending": [],
+ "pending": [
+  {
+   "title": "Director, Landscape Nature Finance",
+   "url": "https://unjobs.org/vacancies/1798408715302",
+   "source": "UNjobs (Remote / Home-based)",
+   "org": "Conservation International",
+   "location": "",
+   "posted": "",
+   "snippet": "Director, Landscape Nature Finance Conservation International Updated: 2026-12-27T21:58:52Z",
+   "hint": "remote",
+   "remote": true,
+   "trusted_gaza": false,
+   "target": false,
+   "tags": [],
+   "id": "https://unjobs.org/vacancies/1798408715302",
+   "where": "remote",
+   "cat": "ngo",
+   "my_org": false
+  }
+ ],
  "last_slot": "2026-12-27T18",
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 119,
+   "count": 127,
    "error": ""
   },
   "ReliefWeb": {
