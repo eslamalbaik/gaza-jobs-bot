@@ -1433,7 +1433,7 @@
  "health": {
   "LinkedIn": {
    "ok": true,
-   "count": 127,
+   "count": 128,
    "error": ""
   },
   "ReliefWeb": {
@@ -1458,7 +1458,7 @@
   },
   "Jobicy": {
    "ok": true,
-   "count": 212,
+   "count": 210,
    "error": ""
   },
   "Working Nomads": {
@@ -1513,7 +1513,7 @@
   },
   "We Work Remotely (Full-Stack)": {
    "ok": true,
-   "count": 269,
+   "count": 270,
    "error": ""
   }
  }
